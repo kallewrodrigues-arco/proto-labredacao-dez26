@@ -1225,8 +1225,8 @@ button.exclusivos2__card, .exclusivos2__card--estatico { cursor: pointer; }
 .unidade__cabecalho h2 { flex: 1; min-width: 0; font-size: 16px; font-weight: 600; }
 .unidade__progresso { display: inline-flex; align-items: center; gap: 8px; }
 .unidade__corpo { display: flex; flex-direction: column; gap: 12px; padding: 0 24px 24px; }
-.conteudo-linha { display: flex; align-items: center; gap: 16px; padding: 20px 24px 20px 0; border-radius: 10px; background: #fff; border: 1px solid var(--border-secondary); overflow: hidden; }
-.conteudo-linha__barra { align-self: stretch; flex: none; width: 6px; background: var(--border-secondary); }
+.conteudo-linha { display: flex; align-items: center; gap: 16px; padding: 20px 24px 20px 0; border-radius: 10px; background: #fff; border: 1px solid var(--border-secondary); position: relative; }
+.conteudo-linha__barra { align-self: stretch; flex: none; width: 6px; background: var(--border-secondary); border-radius: 10px 0 0 10px; }
 .conteudo-linha__corpo { flex: 1; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .conteudo-linha__nome { font-size: 16px; font-weight: 600; }
 .conteudo-linha__acoes { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
@@ -1785,3 +1785,4 @@ button.exclusivos2__card, .exclusivos2__card--estatico { cursor: pointer; }
 .conteudo-linha--clicavel { cursor: pointer; }
 .conteudo-linha--clicavel:hover { background: var(--bg-secondary); }
 .conteudo-linha--clicavel .capitulo-status { cursor: default; }
+.conteudo-linha:has([role="menu"]), .conteudo-linha:has(.capitulo-status__menu) { z-index: 5; }
