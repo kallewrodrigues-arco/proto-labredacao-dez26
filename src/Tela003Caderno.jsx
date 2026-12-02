@@ -52,7 +52,8 @@ function ExclusivosDoDocente({ itens, indice, setIndice, baixavel, onBaixar }) {
 // RI-2205/RI-2206: linha de capítulo ou seção, com "Acessar", chip de status (menu) e "N Atividades" (quando o dado existe)
 function LinhaConteudo({ nome, status, atividades, href, onAcessar, menuAberto, onMenu, onMudarStatus }) {
   return (
-    <div className="conteudo-linha">
+    // A linha inteira abre o capítulo; o "Acessar" segue sendo o ponto do Tab, e o chip de status (com o menu) não navega
+    <div className="conteudo-linha conteudo-linha--clicavel" onClick={(e) => { if (!e.target.closest('a, button, [role="menu"], .capitulo-status')) onAcessar() }}>
       <span className="conteudo-linha__barra" />
       <div className="conteudo-linha__corpo">
         <strong className="conteudo-linha__nome">{nome}</strong>

@@ -1775,3 +1775,13 @@ button.exclusivos2__card, .exclusivos2__card--estatico { cursor: pointer; }
 .serie-caderno__texto strong { font-size: 15px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .serie-caderno__texto small { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-caption); }
 .serie-caderno__disc { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 5px; }
+
+/* Rodada 2: botão do menu lateral que volta à Home e limpa os filtros de todas as telas */
+.menu__limpar { position: absolute; left: 14px; bottom: 16px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; background: #fff; color: var(--text-caption); border: var(--espessura-borda) solid var(--border-secondary); border-radius: var(--raio-medio); cursor: pointer; }
+.menu__limpar:hover { background: var(--bg-secondary); }
+.menu__limpar:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2px; }
+
+/* Rodada 2: a linha de capítulo do Caderno inteira abre o capítulo (o "Acessar" e o chip de status continuam) */
+.conteudo-linha--clicavel { cursor: pointer; }
+.conteudo-linha--clicavel:hover { background: var(--bg-secondary); }
+.conteudo-linha--clicavel .capitulo-status { cursor: default; }

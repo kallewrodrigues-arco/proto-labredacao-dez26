@@ -14,6 +14,8 @@ import { cadernoDaTurma, slug } from './turmasCadernos.js'
 // Endereço não reconhecido, incluindo `#/turmas/{t}/disciplinas/…`, abre a Home.
 export const HASH_LAB = '#/atividades/laboratorio-de-redacao'
 export const HASH_RESET = '#/reset'
+// Rodada 2: o botão do menu lateral avisa o App para limpar os filtros de todas as telas e abre a Home
+export const EVENTO_LIMPAR_FILTROS = 'proto:limpar-filtros'
 export const ABAS_CADERNO = ['relatorio', 'professores']
 
 const enc = encodeURIComponent

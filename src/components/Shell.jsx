@@ -1,4 +1,11 @@
-import { Bell, Calendar, Help, Chevron, Home, Group, Tasks, Chart, Clip, SidebarHide, Logo } from './Icons.jsx'
+import { Bell, Calendar, Help, Chevron, Home, Group, Tasks, Chart, Clip, SidebarHide, Logo, SkipNext } from './Icons.jsx'
+import { EVENTO_LIMPAR_FILTROS } from '../lib/rotas.js'
+
+const TEXTO_LIMPAR = 'Voltar ao início e limpar filtros'
+const voltarAoInicioLimpo = () => {
+  window.dispatchEvent(new Event(EVENTO_LIMPAR_FILTROS))
+  window.location.hash = '#/'
+}
 
 const ITENS = [
   ['Início', Home], ['Turmas', Group], ['Atividades', Tasks],
@@ -33,6 +40,7 @@ export function MenuLateral({ ativo = 'Turmas', hub = null }) {
           )
         })}
       </nav>
+      <button type="button" className="menu__limpar" aria-label={TEXTO_LIMPAR} title={TEXTO_LIMPAR} onClick={voltarAoInicioLimpo}><SkipNext /></button>
     </aside>
   )
 }

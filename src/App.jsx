@@ -10,7 +10,7 @@ import Tela010Correcao from './Tela010Correcao.jsx'
 import Tela013Home from './Tela013Home.jsx'
 import ToastDownload from './components/ToastDownload.jsx'
 import { hashAtividade } from './lib/atividade.js'
-import { parseHash, hashTurma, hashCaderno, hashCapitulo, cadernoIdDe, HASH_RESET } from './lib/rotas.js'
+import { parseHash, hashTurma, hashCaderno, hashCapitulo, cadernoIdDe, HASH_RESET, EVENTO_LIMPAR_FILTROS } from './lib/rotas.js'
 import Tela016HubRecursos from './Tela016HubRecursos.jsx'
 import { ESTADO_PADRAO_RECURSOS } from './lib/recursosEstado.js'
 import { LAB } from './lib/recursos.js'
@@ -83,6 +83,26 @@ function AppTelas({ setToastApp }) {
   const corrigirDoApp = useRef(false)
 
   const [rota, setRota] = useState(() => parseHash(window.location.hash))
+
+  // Botão do menu lateral (Rodada 2): limpa os filtros, buscas e ordens de todas as telas e deixa a Home abrir. Não
+  // desfaz o que a pessoa fez (agendamentos, status, Visível/Oculto, favoritos); isso é do `#/reset`. Os filtros que
+  // vivem dentro de cada tela (Visão geral da turma, Caderno) somem quando a tela é desmontada ao abrir a Home
+  useEffect(() => {
+    const limpar = () => {
+      setHubTurmas(ESTADO_PADRAO_HUB_TURMAS)
+      setHubBusca('')
+      setHubFiltros(FILTROS_PADRAO_HUB)
+      setHubOrdenacao(null)
+      setHubLimite(10)
+      setHubPagina(1)
+      setHubCard(null)
+      setRecursos((r) => ({ ...ESTADO_PADRAO_RECURSOS, buscas: r.buscas, favoritos: r.favoritos }))
+      setMatEstado(null)
+      setCapituloFiltros(null)
+    }
+    window.addEventListener(EVENTO_LIMPAR_FILTROS, limpar)
+    return () => window.removeEventListener(EVENTO_LIMPAR_FILTROS, limpar)
+  }, [])
 
   // Ajustes de interação RI-1915/RI-1916: rolagem centralizada aqui. Ao sair de uma tela, a posição fica guardada por
   // endereço (só em memória). A tela de destino abre no topo, exceto quando é "voltar": as setas e os botões que já

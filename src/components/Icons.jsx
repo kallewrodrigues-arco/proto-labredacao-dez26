@@ -52,6 +52,7 @@ import cartoes_pilha from '../assets/icons/cartoes-pilha.svg'
 import x_circulo from '../assets/icons/x-circulo.svg'
 import eye_off from '../assets/icons/eye-off.svg'
 import arrow_left from '../assets/icons/arrow-left.svg'
+import skip_next from '../assets/icons/skip-next.svg'
 import lista from '../assets/icons/lista.svg'
 import seta_l from '../assets/icons/seta-l.svg'
 import circulo from '../assets/icons/circulo.svg'
@@ -160,6 +161,7 @@ export const XIcone = ({ size = 20 }) => <Ico src={x_icon} size={size} />
 export const CartoesIcone = ({ nome, size = 20 }) => <Ico src={{ leitura: cartoes_leitura, pilha: cartoes_pilha, enviar: upload, revisar: rel_alert_circle, finalizada: check_circle, erro: x_circulo }[nome]} size={size} />
 export const EyeOff = ({ size = 20 }) => <Ico src={eye_off} size={size} />
 export const ArrowLeft = ({ size = 20 }) => <Ico src={arrow_left} size={size} />
+export const SkipNext = ({ size = 20 }) => <Ico src={skip_next} size={size} />
 // Seção novo layout (Figma 6291-86830, 6473-52562, 6458-50486): "Ver índice", título do grupo, chip de status,
 // "Adicionar conteúdo", gráfico do card ("Level Medium") e ✓ do menu de status
 export const ListaIcone = ({ size = 16 }) => <Ico src={lista} size={size} />
