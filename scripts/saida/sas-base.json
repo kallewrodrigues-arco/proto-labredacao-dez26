@@ -1,0 +1,1155 @@
+{
+  "marca": "sas",
+  "tipos": [
+    "Simulado",
+    "Prova",
+    "Lista de exercícios",
+    "Trabalho",
+    "Avaliação SAS Educação",
+    "Proposta de redação"
+  ],
+  "turmas": {
+    "1ª Série A": {
+      "colecao": "Integrada",
+      "progressoMateria": 30,
+      "turmasDoCaderno": [
+        "1ª Série A",
+        "1ª Série B",
+        "1ª Série C"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Aguardando correção | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 8 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Integrada Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Integrada Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Integrada Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Integrada Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "26. O movimento imigratório para o Brasil no século XXI | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Integrada Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Integrada Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Integrada Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Integrada Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 60,
+        "paraCorrigir": 8,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 9
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 20,
+          "desempenho": 95,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Integrada Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Literatura | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Interpretação de texto | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 1ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Interpretação de texto | 1ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 1ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 1ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 1ª série | Unidade 1|Em andamento|0|12 ; Prova | Geometria | 1ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Trigonometria | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 1ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 1ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 1ª série | Unidade 2|Em andamento|0|12 ; Trabalho | Geometria | 1ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 1ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 1ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 1ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 1ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 1ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 1ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 1ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 1ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 1ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 1ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 1ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 1ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 1ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 1ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 1ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "1ª Série B": {
+      "colecao": "Integrada",
+      "progressoMateria": 33,
+      "turmasDoCaderno": [
+        "1ª Série B",
+        "1ª Série A",
+        "1ª Série C"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Integrada Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Integrada Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Integrada Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Integrada Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "26. O movimento imigratório para o Brasil no século XXI | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Integrada Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Integrada Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Integrada Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Integrada Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 0,
+        "paraCorrigir": 0,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 10
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 30,
+          "desempenho": 74,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Integrada Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Literatura | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Interpretação de texto | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 1ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Interpretação de texto | 1ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 1ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 1ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Geometria | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Trigonometria | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 1ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 1ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Geometria | 1ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 1ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 1ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 1ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 1ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 1ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 1ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 1ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 1ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 1ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 1ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 1ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 1ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 1ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 1ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 1ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "1ª Série C": {
+      "colecao": "Integrada",
+      "progressoMateria": 33,
+      "turmasDoCaderno": [
+        "1ª Série C",
+        "1ª Série A",
+        "1ª Série B"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Integrada Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Integrada Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Integrada Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Integrada Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "26. O movimento imigratório para o Brasil no século XXI | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Integrada Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Integrada Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Integrada Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Integrada Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 0,
+        "paraCorrigir": 0,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 10
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 30,
+          "desempenho": 74,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Integrada Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 1ª série | Unidade 1|Em andamento|0|12 ; Prova | Literatura | 1ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Interpretação de texto | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 1ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 1ª série | Unidade 2|Em andamento|0|12 ; Trabalho | Interpretação de texto | 1ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 1ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 1ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Geometria | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Trigonometria | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 1ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 1ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Geometria | 1ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 1ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 1ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 1ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 1ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 1ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 1ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 1ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 1ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 1ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 1ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 1ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 1ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 1ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 1ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 1ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 1ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 1ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 1ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 1ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 1ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 1ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 1ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 1ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "2ª Série A": {
+      "colecao": "Integrada",
+      "progressoMateria": 33,
+      "turmasDoCaderno": [
+        "2ª Série A",
+        "2ª Série B",
+        "2ª Série C",
+        "2ª Série D"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Integrada Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Integrada Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Integrada Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Integrada Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "26. O movimento imigratório para o Brasil no século XXI | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Integrada Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Integrada Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Integrada Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Integrada Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 0,
+        "paraCorrigir": 0,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 10
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 30,
+          "desempenho": 74,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Integrada Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Literatura | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Interpretação de texto | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 2ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Interpretação de texto | 2ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 2ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 2ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Geometria | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Trigonometria | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 2ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 2ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Geometria | 2ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 2ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 2ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 2ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 2ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 2ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 2ª série | Unidade 1|Em andamento|0|12 ; Prova | Físico-Química | 2ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Química Orgânica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 2ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 2ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 2ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 2ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 2ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 2ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 2ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 2ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 2ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 2ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "2ª Série B": {
+      "colecao": "Integrada",
+      "progressoMateria": 33,
+      "turmasDoCaderno": [
+        "2ª Série B",
+        "2ª Série A",
+        "2ª Série C",
+        "2ª Série D"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Integrada Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Integrada Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Integrada Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Integrada Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "26. O movimento imigratório para o Brasil no século XXI | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Integrada Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Integrada Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Integrada Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Integrada Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 0,
+        "paraCorrigir": 0,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 10
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 30,
+          "desempenho": 74,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Integrada Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Literatura | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Interpretação de texto | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 2ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Interpretação de texto | 2ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 2ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 2ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 2ª série | Unidade 1|Em andamento|0|12 ; Prova | Geometria | 2ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Trigonometria | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 2ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 2ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 2ª série | Unidade 2|Em andamento|0|12 ; Trabalho | Geometria | 2ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 2ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 2ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 2ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 2ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 2ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 2ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 2ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 2ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 2ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 2ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 2ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 2ª série | Unidade 1|Em andamento|0|12 ; Prova | Filosofia | 2ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Política | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 2ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 2ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 2ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 2ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "2ª Série C": {
+      "colecao": "Integrada",
+      "progressoMateria": 30,
+      "turmasDoCaderno": [
+        "2ª Série C",
+        "2ª Série A",
+        "2ª Série B",
+        "2ª Série D"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Aguardando correção | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 8 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Integrada Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Integrada Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Integrada Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Integrada Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "26. O movimento imigratório para o Brasil no século XXI | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Integrada Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Integrada Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Integrada Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Integrada Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 60,
+        "paraCorrigir": 8,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 9
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 20,
+          "desempenho": 95,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Integrada Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 2ª série | Unidade 1|Em andamento|0|12 ; Prova | Literatura | 2ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Interpretação de texto | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 2ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 2ª série | Unidade 2|Em andamento|0|12 ; Trabalho | Interpretação de texto | 2ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 2ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 2ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Geometria | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Trigonometria | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 2ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 2ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Geometria | 2ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 2ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 2ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 2ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 2ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 2ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 2ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 2ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 2ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 2ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 2ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 2ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 2ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 2ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 2ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 2ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "2ª Série D": {
+      "colecao": "Integrada",
+      "progressoMateria": 33,
+      "turmasDoCaderno": [
+        "2ª Série D",
+        "2ª Série A",
+        "2ª Série B",
+        "2ª Série C"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Integrada Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Integrada Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Integrada Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Integrada Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "26. O movimento imigratório para o Brasil no século XXI | Integrada Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Integrada Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Integrada Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Integrada Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Integrada Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 0,
+        "paraCorrigir": 0,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 10
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 30,
+          "desempenho": 74,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Integrada Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Literatura | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Interpretação de texto | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 2ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Interpretação de texto | 2ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 2ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 2ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Geometria | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Trigonometria | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 2ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 2ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Geometria | 2ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 2ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 2ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 2ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 2ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 2ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 2ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 2ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 2ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 2ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 2ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 2ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 2ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 2ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 2ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 2ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 2ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 2ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 2ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 2ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 2ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 2ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 2ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 2ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "3ª Série A": {
+      "colecao": "Pré-vestibular",
+      "progressoMateria": 33,
+      "turmasDoCaderno": [
+        "3ª Série A",
+        "3ª Série B"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Pré-vestibular Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Pré-vestibular Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Pré-vestibular Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Pré-vestibular Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Pré-vestibular Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "26. O movimento imigratório para o Brasil no século XXI | Pré-vestibular Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Pré-vestibular Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Pré-vestibular Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Pré-vestibular Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Pré-vestibular Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 0,
+        "paraCorrigir": 0,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 10
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 30,
+          "desempenho": 74,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Pré-vestibular Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 3ª série | Unidade 1|Em andamento|0|12 ; Prova | Literatura | 3ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Interpretação de texto | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 3ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 3ª série | Unidade 2|Em andamento|0|12 ; Trabalho | Interpretação de texto | 3ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 3ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 3ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Geometria | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Trigonometria | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 3ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 3ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Geometria | 3ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 3ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 3ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 3ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 3ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 3ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 3ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 3ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 3ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 3ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 3ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 3ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 3ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 3ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 3ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 3ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "3ª Série B": {
+      "colecao": "Pré-vestibular",
+      "progressoMateria": 30,
+      "turmasDoCaderno": [
+        "3ª Série B",
+        "3ª Série A"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Aguardando correção | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 8 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Pré-vestibular Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Pré-vestibular Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Pré-vestibular Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Pré-vestibular Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Pré-vestibular Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 12",
+        "26. O movimento imigratório para o Brasil no século XXI | Pré-vestibular Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Pré-vestibular Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Pré-vestibular Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Pré-vestibular Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Pré-vestibular Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 60,
+        "paraCorrigir": 8,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 9
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 20,
+          "desempenho": 95,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Pré-vestibular Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Literatura | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Interpretação de texto | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 3ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Interpretação de texto | 3ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 3ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 3ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Geometria | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Trigonometria | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 3ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 3ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Geometria | 3ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 3ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 3ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 3ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 3ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 3ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 3ª série | Unidade 1|Em andamento|0|12 ; Prova | Físico-Química | 3ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Química Orgânica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 3ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 3ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 3ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 3ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 3ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 3ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 3ª série | Unidade 1|Em andamento|0|12 ; Prova | Filosofia | 3ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Política | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 3ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 3ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 3ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 3ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "3ª Série C": {
+      "colecao": "Pré-universitário",
+      "progressoMateria": 33,
+      "turmasDoCaderno": [
+        "3ª Série C",
+        "3ª Série D"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Pré-universitário Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Pré-universitário Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Pré-universitário Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Pré-universitário Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Pré-universitário Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "26. O movimento imigratório para o Brasil no século XXI | Pré-universitário Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Pré-universitário Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Pré-universitário Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Pré-universitário Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Pré-universitário Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 0,
+        "paraCorrigir": 0,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 10
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 30,
+          "desempenho": 74,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Pré-universitário Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Literatura | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Interpretação de texto | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 3ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Interpretação de texto | 3ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 3ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 3ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Geometria | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Trigonometria | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 3ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 3ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Geometria | 3ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 3ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 3ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 3ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 3ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 3ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 3ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 3ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 3ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 3ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 3ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 3ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 3ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 3ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 3ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 3ª série | Unidade 2|Agendada|0|0"
+      ]
+    },
+    "3ª Série D": {
+      "colecao": "Pré-universitário",
+      "progressoMateria": 33,
+      "turmasDoCaderno": [
+        "3ª Série D",
+        "3ª Série C"
+      ],
+      "atividades": [
+        "1. A garantia do saneamento básico como fator para a igualdade social no Brasil | Temas em tendência | Direitos e Cidadania | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "2. A importância do incentivo à cultura no Brasil | Temas em tendência | Cultura | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "3. A obsolescência programada e os seus efeitos na sociedade brasileira | Temas em tendência | Meio Ambiente | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "4. A ocorrência dos casos de bullying nas escolas e os seus impactos ao desenvolvimento das crianças e dos adolescentes brasileiros | Temas em tendência | Educação | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "5. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Temas em tendência | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "6. Desafios para a superação do capacitismo na sociedade brasileira | Temas em tendência | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "7. Desafios para o enfrentamento da cultura da auto-medicação | Temas em tendência | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "8. Efeitos do brain rot sobre as crianças brasileiras na contemporaneidade | Temas em tendência | Tecnologia | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "9. Estratégias para alavancar a prática esportiva no Brasil | Temas em tendência | Saúde | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "10. Perspectivas acerca do fazer científico no Brasil | Temas em tendência | Tecnologia | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "11. Perspectivas acerca do envelhecimento na sociedade brasileira | Banco de propostas | Saúde | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "12. Desafios para a valorização da herança africana no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "13. Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil | Banco de propostas | Trabalho | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "14. Desafios para a valorização de comunidades e povos tradicionais no Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "15. Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil | Banco de propostas | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "16. O estigma associado às doenças mentais na sociedade brasileira | Banco de propostas | Saúde | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "17. O desafio de reduzir as desigualdades entre as regiões do Brasil | Banco de propostas | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "18. Democratização do acesso ao cinema no Brasil | Banco de propostas | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "19. Manipulação do comportamento do usuário pelo controle de dados na internet | Banco de propostas | Tecnologia | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "20. Desafios para a formação educacional de surdos no Brasil | Banco de propostas | Educação | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "21. Caminhos para combater a intolerância religiosa no Brasil | Pré-universitário Redação | Direitos e Cidadania | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "22. Caminhos para combater o racismo no Brasil | Pré-universitário Redação | Direitos e Cidadania | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "23. A persistência da violência contra a mulher na sociedade brasileira | Pré-universitário Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "24. Publicidade infantil em questão no Brasil | Pré-universitário Redação | Educação | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "25. Efeitos da implantação da Lei Seca no Brasil | Pré-universitário Redação | Saúde | Em andamento | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "26. O movimento imigratório para o Brasil no século XXI | Pré-universitário Redação | Direitos e Cidadania | Finalizada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "27. Viver em rede no século XXI: os limites entre o público e o privado | Pré-universitário Redação | Tecnologia | Agendada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "28. O trabalho na construção da dignidade humana | Pré-universitário Redação | Trabalho | Criada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0",
+        "29. O indivíduo frente à ética nacional | Pré-universitário Redação | Educação | Finalizada | Proposta de redação • Redação ENEM | Isabela Monteiro | corrigir 0 | cartões 0",
+        "30. O desafio de se conviver com a diferença | Pré-universitário Redação | Cultura | Agendada | Proposta de redação • Redação ENEM | Paulo Vieira | corrigir 0 | cartões 0"
+      ],
+      "cards": {
+        "cartoesPendentes": 0,
+        "paraCorrigir": 0,
+        "Criadas": 5,
+        "Agendadas": 10,
+        "Em andamento": 5,
+        "Finalizadas": 10
+      },
+      "secoes": [
+        {
+          "nome": "Temas em tendência",
+          "progresso": 30,
+          "desempenho": 74,
+          "eixos": [
+            "Direitos e Cidadania (1, 6)",
+            "Educação (4)",
+            "Saúde (5, 7, 9)",
+            "Tecnologia (8, 10)",
+            "Meio Ambiente (3)",
+            "Cultura (2)"
+          ]
+        },
+        {
+          "nome": "Pré-universitário Redação",
+          "progresso": 30,
+          "desempenho": 77,
+          "eixos": [
+            "Direitos e Cidadania (21, 22, 23, 26)",
+            "Educação (24, 29)",
+            "Saúde (25)",
+            "Tecnologia (27)",
+            "Cultura (30)",
+            "Trabalho (28)"
+          ]
+        },
+        {
+          "nome": "Banco de propostas",
+          "progresso": 40,
+          "desempenho": 65,
+          "eixos": [
+            "Direitos e Cidadania (14, 15, 17)",
+            "Educação (20)",
+            "Saúde (11, 16)",
+            "Tecnologia (19)",
+            "Cultura (12, 18)",
+            "Trabalho (13)"
+          ]
+        }
+      ],
+      "outras": [
+        "Língua Portuguesa: 10 · Simulado | Gramática | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Literatura | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Interpretação de texto | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Produção textual | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Análise linguística | 3ª série | Unidade 1|Finalizada|0|0 ; Prova | Gramática | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Literatura | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Interpretação de texto | 3ª série | Unidade 2|Finalizada|0|0 ; Simulado | Produção textual | 3ª série | Unidade 2|Agendada|0|0 ; Prova | Análise linguística | 3ª série | Unidade 2|Criada|0|0",
+        "Matemática: 12 · Simulado | Álgebra | 3ª série | Unidade 1|Em andamento|0|12 ; Prova | Geometria | 3ª série | Unidade 1|Aguardando correção|8|0 ; Lista de exercícios | Trigonometria | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Estatística | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Probabilidade | 3ª série | Unidade 1|Finalizada|0|0 ; Prova | Funções | 3ª série | Unidade 1|Agendada|0|0 ; Lista de exercícios | Álgebra | 3ª série | Unidade 2|Em andamento|0|12 ; Trabalho | Geometria | 3ª série | Unidade 2|Finalizada|0|0 ; Simulado | Trigonometria | 3ª série | Unidade 2|Agendada|0|0 ; Prova | Estatística | 3ª série | Unidade 2|Criada|0|0 ; Lista de exercícios | Probabilidade | 3ª série | Unidade 2|Finalizada|0|0 ; Trabalho | Funções | 3ª série | Unidade 2|Agendada|0|0",
+        "Biologia: 8 · Simulado | Botânica | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Ecologia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Genética | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Citologia | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Botânica | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Ecologia | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Genética | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Citologia | 3ª série | Unidade 2|Finalizada|0|0",
+        "Química: 6 · Simulado | Química Geral | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Físico-Química | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Química Orgânica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Química Geral | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Físico-Química | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Química Orgânica | 3ª série | Unidade 2|Agendada|0|0",
+        "Física: 8 · Simulado | Mecânica | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Termologia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Óptica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Eletricidade | 3ª série | Unidade 1|Criada|0|0 ; Simulado | Mecânica | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Termologia | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | Óptica | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | Eletricidade | 3ª série | Unidade 2|Finalizada|0|0",
+        "Ciências: 6 · Simulado | Corpo Humano | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Meio Ambiente | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Corpo Humano | 3ª série | Unidade 2|Agendada|0|0 ; Trabalho | Meio Ambiente | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Corpo Humano | 3ª série | Unidade 3|Finalizada|0|0 ; Prova | Meio Ambiente | 3ª série | Unidade 3|Agendada|0|0",
+        "Ciências Naturais: 6 · Simulado | Matéria e Energia | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Terra e Universo | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Vida e Ambiente | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Matéria e Energia | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Terra e Universo | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Vida e Ambiente | 3ª série | Unidade 2|Agendada|0|0",
+        "Ciências Sociais: 6 · Simulado | Sociologia | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Filosofia | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Política | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Sociologia | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Filosofia | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Política | 3ª série | Unidade 2|Agendada|0|0",
+        "História: 8 · Simulado | História Geral | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | História do Brasil | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | História da América | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | História Contemporânea | 3ª série | Unidade 1|Criada|0|0 ; Simulado | História Geral | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | História do Brasil | 3ª série | Unidade 2|Agendada|0|0 ; Lista de exercícios | História da América | 3ª série | Unidade 2|Em andamento|0|0 ; Trabalho | História Contemporânea | 3ª série | Unidade 2|Finalizada|0|0",
+        "Geografia: 6 · Simulado | Geografia Física | 3ª série | Unidade 1|Em andamento|0|0 ; Prova | Geografia Humana | 3ª série | Unidade 1|Finalizada|0|0 ; Lista de exercícios | Geopolítica | 3ª série | Unidade 1|Agendada|0|0 ; Trabalho | Geografia Física | 3ª série | Unidade 2|Criada|0|0 ; Simulado | Geografia Humana | 3ª série | Unidade 2|Finalizada|0|0 ; Prova | Geopolítica | 3ª série | Unidade 2|Agendada|0|0"
+      ]
+    }
+  },
+  "hub": [
+    "1. Profs | Dia 2 | 2ª série | 1º Simulado ENEM | Simulado | Criada | Ana Paula Ribeiro | ",
+    "2. Fixação - Arte ritual | Lista de exercícios | Agendada | Marta Cardoso | ",
+    "3. 1EM | PT | BIOLOGIA | C1 | Prova | Em andamento | Fernanda Lopes | ",
+    "4. Avaliação Diagnóstica - 2ª Série - Física | Avaliação SAS Educação | Cartões pendentes | null | ",
+    "5. A importância do incentivo à cultura no Brasil | Proposta de redação | Para corrigir | Paulo Vieira | #/turmas/t-1a/disciplinas/Laborat%C3%B3rio%20de%20Reda%C3%A7%C3%A3o/materias/Laborat%C3%B3rio%20de%20Reda%C3%A7%C3%A3o/secoes/Temas%20em%20tend%C3%AAncia/atividades/A%20import%C3%A2ncia%20do%20incentivo%20%C3%A0%20cultura%20no%20Brasil/gestao",
+    "6. A importância do incentivo à cultura no Brasil | Proposta de redação | Cartões pendentes | Paulo Vieira | #/turmas/t-2c/disciplinas/Laborat%C3%B3rio%20de%20Reda%C3%A7%C3%A3o/materias/Laborat%C3%B3rio%20de%20Reda%C3%A7%C3%A3o/secoes/Temas%20em%20tend%C3%AAncia/atividades/A%20import%C3%A2ncia%20do%20incentivo%20%C3%A0%20cultura%20no%20Brasil/gestao",
+    "7. Alternativas para o uso adequado da Inteligência Artificial na atenção à saúde brasileira | Proposta de redação | Finalizada | Isabela Monteiro | #/turmas/t-1a/disciplinas/Laborat%C3%B3rio%20de%20Reda%C3%A7%C3%A3o/materias/Laborat%C3%B3rio%20de%20Reda%C3%A7%C3%A3o/secoes/Temas%20em%20tend%C3%AAncia/atividades/Alternativas%20para%20o%20uso%20adequado%20da%20Intelig%C3%AAncia%20Artificial%20na%20aten%C3%A7%C3%A3o%20%C3%A0%20sa%C3%BAde%20brasileira/gestao",
+    "8. Lista de exercícios | Genética | 2ª série | Unidade 2 | Lista de exercícios | Cartões pendentes | Gustavo Rocha | ",
+    "9. Lista de exercícios | Funções | 1ª série | Unidade 2 | Lista de exercícios | Finalizada | Juliana Castro | ",
+    "10. Simulado | Álgebra | 1ª série | Unidade 1 | Simulado | Em andamento | Marcos Tavares | ",
+    "11. Prova | Química Geral | 2ª série | Unidade 1 | Prova | Agendada | Helena Barros | ",
+    "12. Trabalho | Sociologia | 3ª série | Unidade 1 | Trabalho | Criada | Daniela Pires | ",
+    "13. Simulado | Mecânica | 3ª série | Unidade 2 | Simulado | Finalizada | Thiago Martins | ",
+    "14. Lista de exercícios | Corpo Humano | 1ª série | Unidade 1 | Lista de exercícios | Agendada | Patrícia Gomes | ",
+    "15. Prova | História do Brasil | 2ª série | Unidade 2 | Prova | Para corrigir | Leonardo Dias | ",
+    "16. Trabalho | Geografia Humana | 1ª série | Unidade 1 | Trabalho | Finalizada | André Moreira | ",
+    "17. Lista de exercícios | Vida e Ambiente | 2ª série | Unidade 1 | Lista de exercícios | Em andamento | Sérgio Batista | ",
+    "18. Simulado | Literatura | 3ª série | Unidade 3 | Simulado | Agendada | Beatriz Souza | "
+  ]
+}

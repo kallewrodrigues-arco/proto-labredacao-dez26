@@ -1,0 +1,888 @@
+{
+  "anoLetivo": "2026",
+  "series": [
+    "1ª Série",
+    "2ª Série",
+    "3ª Série"
+  ],
+  "turmas": [
+    {
+      "id": "t-1a",
+      "serie": "1ª Série",
+      "nome": "1ª Série A",
+      "turno": "Manhã",
+      "estudantes": 32,
+      "disciplinas": 3,
+      "aguardandoCorrecao": [
+        "Laboratório de Redação"
+      ]
+    },
+    {
+      "id": "t-1b",
+      "serie": "1ª Série",
+      "nome": "1ª Série B",
+      "turno": "Manhã",
+      "estudantes": 30,
+      "disciplinas": 3,
+      "aguardandoCorrecao": []
+    },
+    {
+      "id": "t-1c",
+      "serie": "1ª Série",
+      "nome": "1ª Série C",
+      "turno": "Tarde",
+      "estudantes": 28,
+      "disciplinas": 3,
+      "aguardandoCorrecao": [
+        "Língua Portuguesa"
+      ]
+    },
+    {
+      "id": "t-2a",
+      "serie": "2ª Série",
+      "nome": "2ª Série A",
+      "turno": "Manhã",
+      "estudantes": 33,
+      "disciplinas": 3,
+      "aguardandoCorrecao": []
+    },
+    {
+      "id": "t-2b",
+      "serie": "2ª Série",
+      "nome": "2ª Série B",
+      "turno": "Manhã",
+      "estudantes": 29,
+      "disciplinas": 3,
+      "aguardandoCorrecao": []
+    },
+    {
+      "id": "t-2c",
+      "serie": "2ª Série",
+      "nome": "2ª Série C",
+      "turno": "Tarde",
+      "estudantes": 31,
+      "disciplinas": 3,
+      "aguardandoCorrecao": [
+        "Laboratório de Redação",
+        "Língua Portuguesa"
+      ]
+    },
+    {
+      "id": "t-2d",
+      "serie": "2ª Série",
+      "nome": "2ª Série D",
+      "turno": "Tarde",
+      "estudantes": 27,
+      "disciplinas": 3,
+      "aguardandoCorrecao": []
+    },
+    {
+      "id": "t-3a",
+      "serie": "3ª Série",
+      "nome": "3ª Série A",
+      "turno": "Manhã",
+      "estudantes": 31,
+      "disciplinas": 3,
+      "aguardandoCorrecao": [
+        "Língua Portuguesa"
+      ]
+    },
+    {
+      "id": "t-3b",
+      "serie": "3ª Série",
+      "nome": "3ª Série B",
+      "turno": "Manhã",
+      "estudantes": 28,
+      "disciplinas": 3,
+      "aguardandoCorrecao": [
+        "Laboratório de Redação"
+      ]
+    },
+    {
+      "id": "t-3c",
+      "serie": "3ª Série",
+      "nome": "3ª Série C",
+      "turno": "Tarde",
+      "estudantes": 32,
+      "disciplinas": 3,
+      "aguardandoCorrecao": []
+    },
+    {
+      "id": "t-3d",
+      "serie": "3ª Série",
+      "nome": "3ª Série D",
+      "turno": "Tarde",
+      "estudantes": 29,
+      "disciplinas": 3,
+      "aguardandoCorrecao": []
+    }
+  ],
+  "disciplinas": [
+    {
+      "id": "Língua Portuguesa",
+      "nome": "Língua Portuguesa",
+      "cadernos": [
+        {
+          "nome": "Gramática",
+          "professores": [
+            "Ana Paula Ribeiro",
+            "Carlos Mendes"
+          ]
+        },
+        {
+          "nome": "Literatura",
+          "professores": [
+            "Beatriz Souza"
+          ]
+        },
+        {
+          "nome": "Interpretação de texto",
+          "professores": [
+            "Ana Paula Ribeiro",
+            "Beatriz Souza",
+            "Rafael Lima"
+          ]
+        },
+        {
+          "nome": "Produção textual",
+          "professores": [
+            "Rafael Lima"
+          ]
+        },
+        {
+          "nome": "Análise linguística",
+          "professores": [
+            "Carlos Mendes"
+          ]
+        }
+      ],
+      "cor": "#fddfd8",
+      "corIcone": "#ed3131",
+      "icone": "portugues"
+    },
+    {
+      "id": "Redação",
+      "nome": "Redação",
+      "cadernos": [
+        {
+          "nome": "Redação",
+          "professores": [
+            "Carlos Nunes"
+          ]
+        }
+      ],
+      "cor": "#ffeecc",
+      "corIcone": "#cc8800",
+      "icone": "redacao",
+      "unidades": [
+        {
+          "nome": "Unidade 1 · O texto dissertativo-argumentativo",
+          "capitulos": [
+            {
+              "numero": 1,
+              "nome": "Estrutura do texto",
+              "status": "Concluído",
+              "grupo": "Atividade 1 e 2 · Introdução, desenvolvimento e conclusão",
+              "itens": [
+                {
+                  "titulo": "Vídeo de abertura: as partes da redação",
+                  "tipo": "Vídeo",
+                  "visivel": true,
+                  "inicio": "2026-08-03",
+                  "fim": "2026-08-10"
+                },
+                {
+                  "titulo": "Exercícios de aplicação · Atividades 1 e 2",
+                  "tipo": "Exercícios",
+                  "visivel": true,
+                  "inicio": null,
+                  "fim": null,
+                  "prazoFinalizado": true
+                },
+                {
+                  "titulo": "Artigo de apoio: como organizar os parágrafos",
+                  "tipo": "Artigo",
+                  "visivel": true,
+                  "inicio": "2026-08-10",
+                  "fim": "2026-08-17"
+                },
+                {
+                  "titulo": "Vídeo explicativo: introdução em quatro passos",
+                  "tipo": "Vídeo",
+                  "visivel": true,
+                  "inicio": "2026-08-17",
+                  "fim": "2026-08-24"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "nome": "Tese e argumentos",
+              "status": "Concluído",
+              "grupo": "Atividade 1 e 2 · Da tese ao argumento",
+              "itens": [
+                {
+                  "titulo": "Vídeo de abertura: o que é uma tese",
+                  "tipo": "Vídeo",
+                  "visivel": true,
+                  "inicio": "2026-08-24",
+                  "fim": "2026-08-31"
+                },
+                {
+                  "titulo": "Exercícios de aplicação · Atividades 1 e 2",
+                  "tipo": "Exercícios",
+                  "visivel": true,
+                  "inicio": null,
+                  "fim": null,
+                  "prazoFinalizado": true
+                },
+                {
+                  "titulo": "Artigo de apoio: tipos de argumento",
+                  "tipo": "Artigo",
+                  "visivel": true,
+                  "inicio": "2026-08-31",
+                  "fim": "2026-09-07"
+                },
+                {
+                  "titulo": "Vídeo explicativo: argumento de autoridade e de exemplificação",
+                  "tipo": "Vídeo",
+                  "visivel": true,
+                  "inicio": "2026-09-07",
+                  "fim": "2026-09-14"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "nome": "Coesão e coerência",
+              "status": "Concluído",
+              "grupo": "Atividade 1 e 2 · Conectivos e progressão",
+              "itens": [
+                {
+                  "titulo": "Vídeo de abertura: como encadear as ideias",
+                  "tipo": "Vídeo",
+                  "visivel": true,
+                  "inicio": "2026-09-14",
+                  "fim": "2026-09-21"
+                },
+                {
+                  "titulo": "Exercícios de aplicação · Atividades 1 e 2",
+                  "tipo": "Exercícios",
+                  "visivel": true,
+                  "inicio": null,
+                  "fim": null,
+                  "prazoFinalizado": true
+                },
+                {
+                  "titulo": "Artigo de apoio: operadores argumentativos",
+                  "tipo": "Artigo",
+                  "visivel": true,
+                  "inicio": "2026-09-21",
+                  "fim": "2026-09-28"
+                },
+                {
+                  "titulo": "Vídeo explicativo: coesão entre parágrafos",
+                  "tipo": "Vídeo",
+                  "visivel": true,
+                  "inicio": "2026-09-28",
+                  "fim": "2026-10-05"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Unidade 2 · Repertório sociocultural",
+          "capitulos": [
+            {
+              "numero": 4,
+              "nome": "Como construir repertório",
+              "status": "Concluído",
+              "grupo": "Atividade 1 e 2 · Repertório legitimado",
+              "itens": [
+                {
+                  "titulo": "Vídeo de abertura: de onde vem o repertório",
+                  "tipo": "Vídeo",
+                  "visivel": true,
+                  "inicio": "2026-10-05",
+                  "fim": "2026-10-12"
+                },
+                {
+                  "titulo": "Exercícios de aplicação · Atividades 1 e 2",
+                  "tipo": "Exercícios",
+                  "visivel": true,
+                  "inicio": null,
+                  "fim": null,
+                  "prazoFinalizado": true
+                },
+                {
+                  "titulo": "Artigo de apoio: repertório produtivo",
+                  "tipo": "Artigo",
+                  "visivel": true,
+                  "inicio": "2026-10-12",
+                  "fim": "2026-10-19"
+                },
+                {
+                  "titulo": "Vídeo explicativo: repertório em cada parágrafo",
+                  "tipo": "Vídeo",
+                  "visivel": true,
+                  "inicio": "2026-10-19",
+                  "fim": "2026-10-26"
+                }
+              ]
+            },
+            {
+              "numero": 5,
+              "nome": "Citações e referências",
+              "status": "Em andamento"
+            },
+            {
+              "numero": 6,
+              "nome": "Dados e exemplos",
+              "status": "Planejado",
+              "grupo": "Atividade 1 e 2 · Dados que sustentam o argumento",
+              "itens": [
+                {
+                  "titulo": "Vídeo de abertura: dados que sustentam o argumento",
+                  "tipo": "Vídeo",
+                  "visivel": false,
+                  "inicio": "2026-12-07",
+                  "fim": "2026-12-14"
+                },
+                {
+                  "titulo": "Exercícios de aplicação · Atividades 1 e 2",
+                  "tipo": "Exercícios",
+                  "visivel": false,
+                  "inicio": null,
+                  "fim": null
+                },
+                {
+                  "titulo": "Artigo de apoio: como citar fontes de dados",
+                  "tipo": "Artigo",
+                  "visivel": false,
+                  "inicio": "2026-12-14",
+                  "fim": "2026-12-21"
+                },
+                {
+                  "titulo": "Vídeo explicativo: exemplos históricos e do cotidiano",
+                  "tipo": "Vídeo",
+                  "visivel": false,
+                  "inicio": "2027-02-08",
+                  "fim": "2027-02-15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Unidade 3 · Proposta de intervenção",
+          "capitulos": [
+            {
+              "numero": 7,
+              "nome": "Agente, ação e meio",
+              "status": "Planejado",
+              "grupo": "Atividade 1 e 2 · Os elementos da proposta",
+              "itens": [
+                {
+                  "titulo": "Vídeo de abertura: os cinco elementos da intervenção",
+                  "tipo": "Vídeo",
+                  "visivel": false,
+                  "inicio": "2027-02-15",
+                  "fim": "2027-02-22"
+                },
+                {
+                  "titulo": "Exercícios de aplicação · Atividades 1 e 2",
+                  "tipo": "Exercícios",
+                  "visivel": false,
+                  "inicio": null,
+                  "fim": null
+                },
+                {
+                  "titulo": "Artigo de apoio: como detalhar a ação",
+                  "tipo": "Artigo",
+                  "visivel": false,
+                  "inicio": "2027-02-22",
+                  "fim": "2027-03-01"
+                },
+                {
+                  "titulo": "Vídeo explicativo: agente e meio de execução",
+                  "tipo": "Vídeo",
+                  "visivel": false,
+                  "inicio": "2027-03-01",
+                  "fim": "2027-03-08"
+                }
+              ]
+            },
+            {
+              "numero": 8,
+              "nome": "Finalidade e detalhamento",
+              "status": "Planejado",
+              "grupo": "Atividade 1 e 2 · Fechamento da redação",
+              "itens": [
+                {
+                  "titulo": "Vídeo de abertura: o fecho da redação",
+                  "tipo": "Vídeo",
+                  "visivel": false,
+                  "inicio": "2027-03-08",
+                  "fim": "2027-03-15"
+                },
+                {
+                  "titulo": "Exercícios de aplicação · Atividades 1 e 2",
+                  "tipo": "Exercícios",
+                  "visivel": false,
+                  "inicio": null,
+                  "fim": null
+                },
+                {
+                  "titulo": "Artigo de apoio: finalidade e efeito esperado",
+                  "tipo": "Artigo",
+                  "visivel": false,
+                  "inicio": "2027-03-15",
+                  "fim": "2027-03-22"
+                },
+                {
+                  "titulo": "Vídeo explicativo: revisão da proposta de intervenção",
+                  "tipo": "Vídeo",
+                  "visivel": false,
+                  "inicio": "2027-03-22",
+                  "fim": "2027-03-29"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "exclusivos": [
+        {
+          "titulo": "Livro do professor",
+          "subtitulo": "Redação 1ª série"
+        },
+        {
+          "titulo": "Gabarito comentado",
+          "subtitulo": "Unidade 1"
+        },
+        {
+          "titulo": "Plano de aula",
+          "subtitulo": "Unidade 2"
+        }
+      ],
+      "capitulo5": {
+        "grupo": "Atividade 1 e 2 · Citações em prática",
+        "itens": [
+          {
+            "titulo": "Vídeo de abertura: como citar sem plagiar",
+            "tipo": "Vídeo",
+            "visivel": true,
+            "inicio": "2026-11-09",
+            "fim": "2026-11-16"
+          },
+          {
+            "titulo": "Exercícios de aplicação · Atividades 1 e 2",
+            "tipo": "Exercícios",
+            "visivel": true,
+            "inicio": null,
+            "fim": null,
+            "prazoFinalizado": true
+          },
+          {
+            "titulo": "Artigo de apoio: o uso de repertório",
+            "tipo": "Artigo",
+            "visivel": true,
+            "inicio": "2026-11-16",
+            "fim": "2026-11-23"
+          },
+          {
+            "titulo": "Vídeo explicativo",
+            "tipo": "Vídeo",
+            "visivel": false,
+            "inicio": "2026-11-30",
+            "fim": "2026-12-07"
+          }
+        ]
+      },
+      "atividadesBase": [
+        {
+          "nome": "Redação · Texto dissertativo (rascunho)",
+          "tipo": "Trabalho",
+          "status": "Finalizada"
+        },
+        {
+          "nome": "Lista · Conectivos e coesão",
+          "tipo": "Lista de exercícios",
+          "status": "Em andamento"
+        },
+        {
+          "nome": "Simulado · Repertório e argumentação",
+          "tipo": "Simulado",
+          "status": "Agendada"
+        }
+      ],
+      "atividadesExtras": {
+        "t-2b": [
+          {
+            "nome": "Prova bimestral · Redação",
+            "tipo": "Prova",
+            "status": "Em andamento",
+            "cartoesPendentes": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "Laboratório de Redação",
+      "nome": "Laboratório de Redação",
+      "cadernos": [
+        {
+          "nome": "Laboratório de Redação",
+          "professores": [
+            "Carlos Nunes"
+          ]
+        }
+      ],
+      "cor": "#ffeecc",
+      "corIcone": "#cc8800",
+      "icone": "redacao"
+    }
+  ],
+  "opcoes": {
+    "status": [
+      "Turmas ativas",
+      "Turmas encerradas"
+    ],
+    "etapa": [
+      "Ensino Médio",
+      "Ensino Fundamental"
+    ],
+    "series": [
+      "1ª Série",
+      "2ª Série",
+      "3ª Série"
+    ]
+  },
+  "itensPorPagina": [
+    10,
+    20,
+    50
+  ],
+  "atividadesHub": {
+    "opcoes": {
+      "ano": [
+        "2026",
+        "2025"
+      ],
+      "tipos": [
+        "Simulado",
+        "Prova",
+        "Lista de exercícios",
+        "Trabalho",
+        "Avaliação {marca} Educação",
+        "Proposta de redação"
+      ]
+    },
+    "linhas": [
+      {
+        "n": 1,
+        "nome": "Profs | Dia 2 | 2ª série | 1º Simulado ENEM",
+        "subtitulo": "90 questões",
+        "tipo": "Simulado",
+        "disciplina": "Língua Portuguesa",
+        "aplicacao": null,
+        "inicio": null,
+        "fim": null,
+        "turmas": [],
+        "rotulo": "Criada"
+      },
+      {
+        "n": 2,
+        "disciplina": "Laboratório de Redação",
+        "ligacao": {
+          "turmaId": "t-1a",
+          "ordem": 1
+        },
+        "turmas": [
+          "t-1a",
+          "t-1b",
+          "t-1c"
+        ]
+      },
+      {
+        "n": 3,
+        "disciplina": "Laboratório de Redação",
+        "ligacao": {
+          "turmaId": "t-2c",
+          "ordem": 2
+        },
+        "turmas": [
+          "t-2a",
+          "t-2b",
+          "t-2c",
+          "t-2d"
+        ]
+      },
+      {
+        "n": 4,
+        "disciplina": "Laboratório de Redação",
+        "ligacao": {
+          "turmaId": "t-1a",
+          "ordem": 4
+        },
+        "turmas": [
+          "t-1a",
+          "t-1b",
+          "t-1c"
+        ]
+      },
+      {
+        "n": 5,
+        "nome": "Prova | Redação | 2ª série | Bimestre 3",
+        "subtitulo": "20 questões",
+        "tipo": "Prova",
+        "disciplina": "Redação",
+        "aplicacao": "I",
+        "inicio": "2026-10-12T08:00",
+        "fim": "2026-10-16T23:59",
+        "turmas": [
+          "t-2b"
+        ],
+        "rotulo": "Cartões pendentes"
+      },
+      {
+        "n": 6,
+        "nome": "Lista | Conectivos e coesão | 2ª série | Unidade 1",
+        "subtitulo": "10 questões",
+        "tipo": "Lista de exercícios",
+        "disciplina": "Redação",
+        "aplicacao": "D",
+        "inicio": "2026-10-19T08:00",
+        "fim": "2026-10-23T23:59",
+        "turmas": [
+          "t-2a",
+          "t-2b",
+          "t-2c",
+          "t-2d"
+        ],
+        "rotulo": "Em andamento",
+        "tag": "3F7L8O"
+      },
+      {
+        "n": 7,
+        "nome": "Simulado | Repertório e argumentação | 3ª série | Unidade 2",
+        "subtitulo": "30 questões",
+        "tipo": "Simulado",
+        "disciplina": "Redação",
+        "aplicacao": "D",
+        "inicio": "2026-11-03T08:00",
+        "fim": "2026-11-06T23:59",
+        "turmas": [
+          "t-3a",
+          "t-3b",
+          "t-3c",
+          "t-3d"
+        ],
+        "rotulo": "Agendada"
+      },
+      {
+        "n": 8,
+        "nome": "Simulado | Literatura | 3ª série | Unidade 3",
+        "subtitulo": "45 questões",
+        "tipo": "Simulado",
+        "disciplina": "Língua Portuguesa",
+        "aplicacao": "D",
+        "inicio": "2026-10-29T08:00",
+        "fim": "2026-10-31T23:59",
+        "turmas": [
+          "t-3a",
+          "t-3b",
+          "t-3c",
+          "t-3d"
+        ],
+        "rotulo": "Agendada"
+      },
+      {
+        "n": 9,
+        "nome": "Redação | Texto dissertativo (rascunho) | 1ª série | Unidade 1",
+        "subtitulo": "Trabalho dissertativo",
+        "tipo": "Trabalho",
+        "disciplina": "Redação",
+        "aplicacao": "D",
+        "inicio": "2026-09-29T08:00",
+        "fim": "2026-10-02T23:59",
+        "turmas": [
+          "t-1a",
+          "t-1b",
+          "t-1c"
+        ],
+        "rotulo": "Finalizada"
+      }
+    ],
+    "itensPorPagina": [
+      10,
+      25,
+      50
+    ]
+  },
+  "recursos": {
+    "_fonte": "Textos do painel Detalhes (Descrição e 3ª linha de \"Em uso nas matérias\") gerados por IA a pedido do usuário em 01/12; o resto vem de recursos-v2 (lib/recursos.js)",
+    "descricoes": {
+      "Arte 1": "Este caderno aborda elementos visuais, formas, cores e manifestações artísticas presentes no cotidiano. O objetivo é reconhecer diferentes linguagens artísticas e desenvolver a percepção estética. Trabalha a habilidade EF69AR01, que envolve identificar formas de expressão artística. Indicado para introdução e exploração inicial dos conceitos.",
+      "Arte 2": "Este caderno apresenta temas científicos relacionados à observação, investigação e interpretação de fenômenos naturais. O objetivo é desenvolver o pensamento científico e a capacidade de relacionar evidências a explicações. Trabalha a habilidade EF07CI06, que envolve compreender aspectos da diversidade biológica. Indicado para introdução e revisão.",
+      "Arte 3": "Este caderno aborda aspectos culturais, sociais e históricos que ajudam a compreender diferentes contextos do mundo. O objetivo é ampliar a percepção sobre culturas e formas de organização social. Trabalha a habilidade EF08AR01, que envolve reconhecer manifestações artísticas de diferentes contextos. Indicado para aprofundamento.",
+      "Biologia": "Este caderno aborda paisagens, territórios, relações entre sociedade e natureza e transformações ambientais. O objetivo é compreender fenômenos geográficos e seus impactos. Trabalha a habilidade EF09GE01, que envolve analisar características de diferentes regiões. Indicado para introdução e revisão.",
+      "ENEM Revisão Final": "Este caderno revisa acontecimentos históricos, processos sociais e transformações políticas relevantes para o ENEM. O objetivo é interpretar fontes e relacionar acontecimentos a seus contextos. Trabalha a habilidade EM13CHS101, que envolve analisar fontes históricas. Indicado para revisão e preparação para avaliações.",
+      "ENEM por Habilidades 1": "Este caderno apresenta questões de Língua Inglesa organizadas por competências e habilidades, com foco em leitura e interpretação. O objetivo é identificar informações, sentidos e contextos em textos diversos. Trabalha a habilidade EM13LGG403, que envolve compreender usos da língua em contextos sociais. Indicado para revisão e aprofundamento.",
+      "ENEM por Habilidades 2": "Este caderno reúne atividades de Língua Portuguesa voltadas à leitura, interpretação e análise textual. O objetivo é reconhecer sentidos, recursos linguísticos e estratégias discursivas. Trabalha a habilidade EM13LP01, que envolve compreender e produzir textos em diferentes contextos. Indicado para revisão e aprofundamento.",
+      "Español 1": "Este caderno apresenta situações matemáticas relacionadas a números, operações e resolução de problemas. O objetivo é desenvolver o raciocínio lógico e a compreensão de procedimentos básicos. Trabalha a habilidade EF06MA03, que envolve resolver problemas com números naturais. Indicado para introdução e prática.",
+      "Español 2": "Este caderno aborda conceitos matemáticos, estratégias de cálculo e interpretação de situações-problema. O objetivo é ampliar a compreensão das operações e o uso de diferentes procedimentos. Trabalha a habilidade EF07MA02, que envolve resolver problemas com números inteiros. Indicado para revisão e aprofundamento.",
+      "Español 3": "Este caderno reúne questões e atividades de preparação para o ENEM, com foco em estratégias de resolução e interpretação. O objetivo é desenvolver autonomia e aplicar conhecimentos em situações contextualizadas. Trabalha a habilidade EM13MAT101, que envolve interpretar situações com dados e informações. Indicado para revisão.",
+      "Práticas de Produção Textual 1": "Este caderno apresenta atividades de criação, interpretação e organização de produções artísticas. O objetivo é desenvolver a expressão pessoal e a análise de diferentes linguagens. Trabalha a habilidade EF69AR05, que envolve experimentar formas de criação visual. Indicado para introdução e prática.",
+      "Práticas de Produção Textual 2": "Este caderno propõe atividades de investigação e registro de fenômenos científicos. O objetivo é organizar observações, formular hipóteses e comunicar resultados. Trabalha a habilidade EF09CI01, que envolve investigar transformações da matéria. Indicado para introdução e aprofundamento.",
+      "Práticas de Produção Textual 3": "Este caderno aborda temas sociais, culturais e ambientais por meio de atividades de produção e análise. O objetivo é desenvolver argumentação e compreensão de diferentes contextos. Trabalha a habilidade EM13CHS103, que envolve analisar processos e relações sociais. Indicado para aprofundamento.",
+      "Vestibulares SP": "Este caderno reúne questões sobre território, população, paisagens, economia e questões ambientais. O objetivo é interpretar fenômenos geográficos e relacionar escalas de análise. Trabalha a habilidade EM13CHS106, que envolve analisar relações entre sociedade e natureza. Indicado para revisão e preparação para vestibulares.",
+      "Vestibulares Comentados Fuvest e Unicamp": "Este caderno apresenta questões comentadas sobre acontecimentos históricos, sociedades e transformações culturais. O objetivo é interpretar fontes e compreender processos históricos. Trabalha a habilidade EF06HI01, que envolve identificar diferentes formas de registro histórico. Indicado para introdução e revisão.",
+      "Ciências": "Este caderno aborda fenômenos naturais, matéria, energia e relações entre seres vivos e ambiente. O objetivo é desenvolver a investigação científica e a compreensão de conceitos fundamentais. Trabalha a habilidade EF07CI01, que envolve identificar mudanças físicas e químicas. Indicado para introdução e aprofundamento.",
+      "Geografia": "Este caderno apresenta atividades de leitura, interpretação e produção de textos em diferentes contextos. O objetivo é compreender informações, identificar ideias principais e desenvolver a comunicação escrita. Trabalha a habilidade EF08LP03, que envolve analisar textos e suas informações. Indicado para revisão e aprofundamento.",
+      "Gramática": "Este caderno aborda conceitos matemáticos, operações, relações numéricas e resolução de problemas. O objetivo é desenvolver o raciocínio lógico e aplicar estratégias de cálculo. Trabalha a habilidade EF09MA04, que envolve resolver problemas com números reais. Indicado para introdução e revisão.",
+      "História": "Este caderno apresenta conceitos matemáticos, estratégias de resolução e situações envolvendo números e relações. O objetivo é ampliar o domínio de procedimentos matemáticos e a interpretação de problemas. Trabalha a habilidade EM13MAT301, que envolve resolver problemas com funções. Indicado para revisão e aprofundamento.",
+      "Literatura": "Este caderno reúne questões e práticas de preparação para o ENEM, com foco em interpretação e resolução de problemas. O objetivo é aplicar conhecimentos em situações contextualizadas e desenvolver estratégias de resposta. Trabalha a habilidade EM13MAT102, que envolve analisar situações com dados e relações matemáticas. Indicado para revisão.",
+      "Língua Inglesa": "Este caderno aborda manifestações artísticas, processos de criação e diferentes linguagens culturais. O objetivo é reconhecer expressões artísticas e compreender suas relações com contextos sociais. Trabalha a habilidade EM13LGG601, que envolve apreciar e analisar manifestações culturais. Indicado para introdução e aprofundamento.",
+      "Redação": "Este caderno apresenta atividades de investigação científica, observação e análise de fenômenos naturais. O objetivo é desenvolver o pensamento científico e a interpretação de evidências. Trabalha a habilidade EF06CI01, que envolve observar e descrever propriedades dos materiais. Indicado para introdução e revisão.",
+      "Química 1": "Este caderno aborda aspectos culturais, sociais e ambientais relacionados ao mundo e às transformações nele presentes. O objetivo é compreender relações entre fenômenos e contextos. Trabalha a habilidade EF07GE06, que envolve analisar mudanças no espaço geográfico. Indicado para introdução e aprofundamento.",
+      "Química 2": "Este caderno apresenta temas geográficos relacionados a territórios, paisagens e relações entre sociedade e natureza. O objetivo é interpretar fenômenos e compreender transformações espaciais. Trabalha a habilidade EF08GE05, que envolve analisar processos econômicos e suas relações espaciais. Indicado para revisão e aprofundamento.",
+      "Química 3": "Este caderno aborda acontecimentos, processos e conceitos históricos que ajudam a compreender diferentes sociedades. O objetivo é analisar fontes e relacionar acontecimentos a seus contextos. Trabalha a habilidade EF09HI01, que envolve compreender transformações históricas contemporâneas. Indicado para introdução e revisão.",
+      "Matemática": "Este caderno aborda conteúdos matemáticos como funções, geometria, estatística e resolução de problemas. O objetivo é aplicar conceitos e estratégias em situações cotidianas e acadêmicas. Trabalha a habilidade EM13MAT301, que envolve resolver problemas com funções. Indicado para revisão e aprofundamento.",
+      "Laboratório de Redação": "Este espaço reúne propostas de redação no modelo ENEM organizadas por eixos temáticos, como Direitos e Cidadania, Educação, Saúde, Tecnologia, Meio Ambiente e Cultura. O objetivo é desenvolver argumentação e escrita. Trabalha a habilidade EM13LP05, que envolve construir argumentos. Indicado para prática e aprofundamento. O professor agenda propostas, envia cartões-resposta e corrige."
+    },
+    "terceiraMateria": {
+      "Arte 1": {
+        "nome": "Expressão Artística",
+        "turma": "6º ano A",
+        "turno": "Manhã"
+      },
+      "Arte 2": {
+        "nome": "Investigação Científica",
+        "turma": "7º ano B",
+        "turno": "Tarde"
+      },
+      "Arte 3": {
+        "nome": "Cultura e Sociedade",
+        "turma": "8º ano C",
+        "turno": "Integral"
+      },
+      "Biologia": {
+        "nome": "Estudos do Território",
+        "turma": "9º ano A",
+        "turno": "Manhã"
+      },
+      "ENEM Revisão Final": {
+        "nome": "História Contemporânea",
+        "turma": "1ª série B",
+        "turno": "Tarde"
+      },
+      "ENEM por Habilidades 1": {
+        "nome": "Inglês para Vestibulares",
+        "turma": "2ª série C",
+        "turno": "Manhã"
+      },
+      "ENEM por Habilidades 2": {
+        "nome": "Interpretação de Textos",
+        "turma": "3ª série A",
+        "turno": "Integral"
+      },
+      "Español 1": {
+        "nome": "Matemática Básica",
+        "turma": "6º ano B",
+        "turno": "Tarde"
+      },
+      "Español 2": {
+        "nome": "Matemática Aplicada",
+        "turma": "7º ano C",
+        "turno": "Manhã"
+      },
+      "Español 3": {
+        "nome": "Preparação para ENEM",
+        "turma": "8º ano A",
+        "turno": "Integral"
+      },
+      "Práticas de Produção Textual 1": {
+        "nome": "Ateliê de Artes",
+        "turma": "9º ano B",
+        "turno": "Tarde"
+      },
+      "Práticas de Produção Textual 2": {
+        "nome": "Laboratório Científico",
+        "turma": "1ª série C",
+        "turno": "Manhã"
+      },
+      "Práticas de Produção Textual 3": {
+        "nome": "Sociedade e Cultura",
+        "turma": "2ª série A",
+        "turno": "Integral"
+      },
+      "Vestibulares SP": {
+        "nome": "Geografia dos Vestibulares",
+        "turma": "3ª série B",
+        "turno": "Tarde"
+      },
+      "Vestibulares Comentados Fuvest e Unicamp": {
+        "nome": "História e Atualidades",
+        "turma": "6º ano C",
+        "turno": "Manhã"
+      },
+      "Ciências": {
+        "nome": "Ciências da Natureza",
+        "turma": "7º ano A",
+        "turno": "Integral"
+      },
+      "Geografia": {
+        "nome": "Comunicação e Linguagem",
+        "turma": "8º ano B",
+        "turno": "Tarde"
+      },
+      "Gramática": {
+        "nome": "Matemática e Raciocínio",
+        "turma": "9º ano C",
+        "turno": "Manhã"
+      },
+      "História": {
+        "nome": "Matemática Avançada",
+        "turma": "1ª série A",
+        "turno": "Integral"
+      },
+      "Literatura": {
+        "nome": "Matemática para ENEM",
+        "turma": "2ª série B",
+        "turno": "Tarde"
+      },
+      "Língua Inglesa": {
+        "nome": "Arte e Cultura",
+        "turma": "3ª série C",
+        "turno": "Manhã"
+      },
+      "Redação": {
+        "nome": "Ciências Experimentais",
+        "turma": "6º ano A",
+        "turno": "Integral"
+      },
+      "Química 1": {
+        "nome": "Conhecimentos Gerais",
+        "turma": "7º ano B",
+        "turno": "Tarde"
+      },
+      "Química 2": {
+        "nome": "Geografia Aplicada",
+        "turma": "8º ano C",
+        "turno": "Manhã"
+      },
+      "Química 3": {
+        "nome": "História e Sociedade",
+        "turma": "9º ano A",
+        "turno": "Integral"
+      },
+      "Matemática": {
+        "nome": "Matemática e Modelagem",
+        "turma": "3ª série B",
+        "turno": "Tarde"
+      }
+    }
+  }
+}
