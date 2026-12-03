@@ -6,7 +6,6 @@ import gestaoIlustracao from '../assets/marcas/coc/gestao-ilustracao.svg'
 import envioIlustracao from '../assets/marcas/coc/envio-ilustracao.svg'
 import planoDeAula from '../assets/marcas/coc/prop-plano-de-aula.png'
 import proposta from '../assets/marcas/coc/prop-proposta.png'
-import videoPalco from '../assets/marcas/coc/prop-video-palco.png'
 import sas from './sas.js'
 import materiais from './coc-materiais.js'
 import homeArte from '../assets/marcas/coc/home/arte-topo.svg'
@@ -48,8 +47,8 @@ export default {
     professor: { pdf: PDFS['../assets/marcas/coc/pdf/plano-de-aula.pdf'], imagem: planoDeAula },
     proposta: { pdf: PDFS['../assets/marcas/coc/pdf/proposta-de-redacao.pdf'], imagem: proposta },
   },
-  // TELA-005: quadro do vídeo do COC, enviado pelo usuário (2026-10-28)
-  videoPalco,
+  // Rodada 2 (C-58): "Material de apoio" toca o vídeo do Vimeo incorporado, o mesmo em todas as atividades
+  videoApoio: 'https://vimeo.com/1174516467',
   // Materiais reais RI-1301: PDFs e vídeo das propostas que já têm arquivo
   materiais,
   colecaoDaTurma,

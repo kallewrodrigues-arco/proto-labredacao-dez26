@@ -25,7 +25,7 @@ function itensDosMateriais(m) {
   const pdf = (id, rotulo) => (m[id] ? [{ id, rotulo, tipo: 'pdf', pdf: m[id] }] : [])
   const professor = [...pdf('plano', 'Plano de aula'), ...pdf('apoioProfessor', 'Texto de apoio ao professor')]
   const estudante = [...pdf('proposta', 'Proposta de redação'), ...pdf('bibliografia', 'Bibliografia do estudante')]
-  if (m.video) estudante.push({ id: 'apoio', rotulo: 'Material de apoio', tipo: 'video' })
+  if (m.video) estudante.push({ id: 'apoio', rotulo: 'Material de apoio', tipo: 'video', video: m.video })
   return [
     { id: 'professor', rotulo: 'Materiais do professor', filhos: professor },
     { id: 'estudante', rotulo: 'Materiais do estudante', filhos: estudante },

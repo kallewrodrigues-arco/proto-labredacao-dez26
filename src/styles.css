@@ -1786,3 +1786,9 @@ button.exclusivos2__card, .exclusivos2__card--estatico { cursor: pointer; }
 .conteudo-linha--clicavel:hover { background: var(--bg-secondary); }
 .conteudo-linha--clicavel .capitulo-status { cursor: default; }
 .conteudo-linha:has([role="menu"]), .conteudo-linha:has(.capitulo-status__menu) { z-index: 5; }
+
+/* Rodada 2 (C-58): player real do Material de apoio (SAS: arquivo local vertical; COC: Vimeo 16:9) */
+.prop-video__vimeo { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--raio-medio); background: #000; }
+.prop-video--arquivo { display: flex; justify-content: center; max-width: none; }
+.prop-video__arquivo { display: block; width: auto; max-width: 100%; height: auto; max-height: calc(100vh - 56px - 48px); border-radius: var(--raio-medio); background: #000; }
+.prop-video__erro { margin: 0; padding: 24px; color: var(--text-label); font-size: 14px; text-align: center; }

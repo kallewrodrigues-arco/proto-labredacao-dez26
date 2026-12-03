@@ -7,7 +7,7 @@ import gestaoIlustracao from '../assets/marcas/sas/gestao-ilustracao.svg'
 import envioIlustracao from '../assets/marcas/sas/envio-ilustracao.svg'
 import planoDeAula from '../assets/marcas/sas/prop-plano-de-aula.png'
 import proposta from '../assets/marcas/sas/prop-proposta.png'
-import videoPalco from '../assets/marcas/sas/prop-video-palco.png'
+import videoApoio from '../assets/marcas/sas/material-apoio.mp4'
 import materiais from './sas-materiais.js'
 import homeArte from '../assets/marcas/sas/home/arte-topo.svg'
 import homeSugestao1 from '../assets/marcas/sas/home/sugestao-1.png'
@@ -71,7 +71,8 @@ export default {
     professor: { pdf: PDFS['../assets/pdf/plano-de-aula.pdf'], imagem: planoDeAula },
     proposta: { pdf: PDFS['../assets/pdf/proposta-de-redacao.pdf'], imagem: proposta },
   },
-  videoPalco,
+  // Rodada 2 (C-58): "Material de apoio" toca a gravação enviada pelo usuário (2026-12-03), como arquivo local
+  videoApoio,
   // Materiais reais RI-1301: PDFs das propostas que já têm arquivo
   materiais,
   colecaoDaTurma,

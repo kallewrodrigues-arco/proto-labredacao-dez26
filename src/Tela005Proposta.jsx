@@ -70,7 +70,7 @@ export default function Tela005Proposta({ turmaId, disciplinaId, cadernoNome, ca
           onAlternarGrupo={(id) => setGrupoAberto((a) => (a === id ? null : id))}
         />
         <main className={`prop-central${claro ? ' prop-central--claro' : ''}`} data-item={selecionado} ref={centralRef}>
-          {claro ? <PlayerVideo /> : <DocumentoProposta item={selecionado} material={material} />}
+          {claro ? <PlayerVideo key={selecionado} origem={itemAtivo?.video} /> : <DocumentoProposta item={selecionado} material={material} />}
         </main>
       </div>
       {envio.drawer}
