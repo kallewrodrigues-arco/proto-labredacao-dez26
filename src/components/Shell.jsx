@@ -40,9 +40,13 @@ export function MenuLateral({ ativo = 'Turmas', hub = null }) {
           )
         })}
       </nav>
-      <button type="button" className="menu__limpar" aria-label={TEXTO_LIMPAR} title={TEXTO_LIMPAR} onClick={voltarAoInicioLimpo}><SkipNext /></button>
     </aside>
   )
+}
+
+// Rodada 2 (C-57): o botão aparece em todas as telas (renderizado uma vez no App), para o professor recomeçar de qualquer lugar
+export function BotaoRecomecar() {
+  return <button type="button" className="menu__limpar" aria-label={TEXTO_LIMPAR} title={TEXTO_LIMPAR} onClick={voltarAoInicioLimpo}><SkipNext /></button>
 }
 
 export function BarraSuperior() {

@@ -9,6 +9,7 @@ import Tela009HubAtividades from './Tela009HubAtividades.jsx'
 import Tela010Correcao from './Tela010Correcao.jsx'
 import Tela013Home from './Tela013Home.jsx'
 import ToastDownload from './components/ToastDownload.jsx'
+import { BotaoRecomecar } from './components/Shell.jsx'
 import { hashAtividade } from './lib/atividade.js'
 import { parseHash, hashTurma, hashCaderno, hashCapitulo, cadernoIdDe, HASH_RESET, EVENTO_LIMPAR_FILTROS } from './lib/rotas.js'
 import Tela016HubRecursos from './Tela016HubRecursos.jsx'
@@ -27,6 +28,7 @@ export default function App() {
   return (
     <>
       <AppTelas setToastApp={setToastApp} />
+      <BotaoRecomecar />
       <ToastDownload toast={toastApp} onFechar={() => setToastApp(null)} />
     </>
   )

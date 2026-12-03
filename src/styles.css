@@ -1777,7 +1777,7 @@ button.exclusivos2__card, .exclusivos2__card--estatico { cursor: pointer; }
 .serie-caderno__disc { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 5px; }
 
 /* Rodada 2: botão do menu lateral que volta à Home e limpa os filtros de todas as telas */
-.menu__limpar { position: absolute; left: 14px; bottom: 16px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; background: #fff; color: var(--text-caption); border: var(--espessura-borda) solid var(--border-secondary); border-radius: var(--raio-medio); cursor: pointer; }
+.menu__limpar { position: fixed; z-index: 20; left: 14px; bottom: 16px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; background: #fff; color: var(--text-caption); border: var(--espessura-borda) solid var(--border-secondary); border-radius: var(--raio-medio); cursor: pointer; }
 .menu__limpar:hover { background: var(--bg-secondary); }
 .menu__limpar:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2px; }
 
