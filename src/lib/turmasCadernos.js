@@ -14,7 +14,8 @@ const turmaPorId = Object.fromEntries(data.turmas.map((t) => [t.id, t]))
 
 // Ajuste pós-fase 4: só Gramática e Literatura entre os cadernos de LP. A Literatura usa a cor da disciplina Literatura do
 // documento ICONES-E-CORES-LMS.md, hex do Figma Hub de Turmas (selo #bb3e14, card #ffe7d6); sem ícone próprio, mantém o atual
-const CADERNOS_LP = ['Gramática', 'Literatura']
+// Rodada 2 (C-59): Literatura fica oculta no Hub de Turmas e no menu lateral; os dados seguem no mock, basta recolocá-la aqui
+const CADERNOS_LP = ['Gramática']
 const COR_CADERNO = { Literatura: { cor: '#FFE7D6', corIcone: '#bb3e14' } }
 
 function montar(disciplina, cadernoDados) {

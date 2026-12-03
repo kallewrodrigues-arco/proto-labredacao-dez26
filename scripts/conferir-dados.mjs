@@ -112,7 +112,7 @@ async function conferir(marcaId) {
     for (const t of data.turmas) {
       const cs = tc.cadernosDaTurma(t)
       cadernosPorTurma[t.nome] = cs.map((c) => `${c.nome}${c.compartilhado ? ` (compartilhado: ${tc.turmasDoCaderno(t, c).length})` : ''}`)
-      confere(cs.length === 4, `${marcaId} ${t.nome}: ${cs.length} cadernos, esperado 4`)
+      confere(cs.length === 3, `${marcaId} ${t.nome}: ${cs.length} cadernos, esperado 3 (Gramática, Redação, Lab; Literatura oculta, C-59)`)
     }
     const cardsHub = Object.fromEntries(data.series.map((s) => [s, tc.cadernosDaSerie(s).length]))
 
