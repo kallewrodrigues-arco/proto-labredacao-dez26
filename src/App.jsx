@@ -384,7 +384,12 @@ function AppTelas({ setToastApp }) {
         onVoltar={() => voltarDeAplicar(rota)}
         onSalvo={(n) => {
           setToastApp({ id: Date.now(), icone: 'agenda', titulo: 'Atividade agendada', arquivo: `Agendada para ${n === 1 ? '1 turma' : `${n} turmas`}.` })
-          voltarDeAplicar(rota)
+          // Rodada 2 (C-56): salvar leva sempre à TELA-006 da atividade; a entrada da TELA-007 é trocada, então o Voltar do navegador pula o formulário
+          veioDoApp.current = false
+          veioDoHubAtividades.current = false
+          veioDaVisaoGeral.current = false
+          veioDaAtividade.current = false
+          window.location.replace(`${hashAtividade(rota.turmaId, rota.disciplinaId, rota.cadernoNome, rota.capituloNome, rota.atividadeNome)}/gestao`)
         }}
       />
     )
