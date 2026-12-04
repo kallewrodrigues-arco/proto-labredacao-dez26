@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { IcoRec } from './RecursosBase.jsx'
-import { Caixa, useEsc } from './RecursosFiltros.jsx'
+import { Caixa, useEsc, useFecharFora } from './RecursosFiltros.jsx'
 import capaBiologia from '../assets/recursos/capa-biologia-2.png'
 import iconeIa from '../assets/recursos/icon-ai-desc.png'
 import {
@@ -22,7 +22,7 @@ function ItemPrevia({ it, onAbrir }) {
     )
   }
   return (
-    <div className="rec-previa__item">
+    <div className={`rec-previa__item${it.estatico ? ' rec-previa__item--estatico' : ''}`}>
       <span className="rec-previa__item-ico" style={{ background: it.bg, color: it.fg }}><IcoRec nome={it.icone} size={20} /></span>
       <span className="rec-previa__item-txt"><strong>{it.titulo}</strong><span>{it.sub}</span></span>
     </div>
@@ -118,6 +118,7 @@ export function PreviaRecurso({ item, detalhesAbertos, onFechar, onAlternarDetal
               {FORMATOS_PREVIA.map(([r, ic]) => <span key={r} className="rec-previa__formato"><IcoRec nome={ic} size={16} />{r}</span>)}
             </div>
             <div className="rec-previa__h-livro">Livro 1</div>
+            {previa.grupos && <div className="rec-previa__lista">{previa.livro.map((it) => <ItemPrevia key={it.titulo} it={it} />)}</div>}
             {previa.grupos ? previa.grupos.map((g, i) => (
               <div key={g.capitulo} className="rec-previa__recuo">
                 <div id={`prev-c${i}`} className="rec-previa__h-cap">{g.capitulo}</div>
@@ -184,14 +185,15 @@ function urlDe(item) {
 // Chip do passo "Adicionar a uma matéria" (Série e Disciplina)
 function ChipAdd({ rotulo, opcoes, marcados, desabilitado, aberto, onAlternar, onFechar, onMarcar, onLimpar }) {
   useEsc(aberto && !desabilitado, onFechar)
+  const raiz = useRef(null)
+  useFecharFora(aberto && !desabilitado, onFechar, raiz)
   const texto = marcados.length === 0 ? rotulo : marcados.length === 1 ? marcados[0] : `${marcados[0]} +${marcados.length - 1}`
   if (desabilitado) return <span className="rec-chip rec-chip--desab" aria-disabled="true">{rotulo}<IcoRec nome="arrow-down-01" size={15} /></span>
   return (
-    <div className="rec-chip-wrap">
+    <div className="rec-chip-wrap" ref={raiz}>
       <button type="button" className={`rec-chip rec-chip--add${marcados.length ? ' rec-chip--ativo' : ''}`} aria-expanded={aberto} onClick={onAlternar}>{texto}<IcoRec nome="arrow-down-01" size={15} /></button>
       {aberto && (
         <>
-          <div className="rec-fundo-clique" onClick={onFechar} />
           <div className="rec-menu-filtro rec-menu-filtro--add" role="group" aria-label={rotulo}>
             <div className="rec-menu-filtro__lista rec-menu-filtro__lista--add">
               {opcoes.map((o, i) => {
@@ -228,6 +230,8 @@ function AdicionarMateria({ onVoltar, onConfirmar }) {
   const [matHover, setMatHover] = useState(null)
   const timers = useRef([])
   useEsc(secaoAberta, () => setSecaoAberta(false))
+  const secaoRef = useRef(null)
+  useFecharFora(secaoAberta, () => setSecaoAberta(false), secaoRef)
   useEffect(() => () => timers.current.forEach(clearTimeout), [])
   const espera = (fn, ms) => { timers.current.push(setTimeout(fn, ms)) }
   const marcar = (set) => (nome) => {
@@ -298,7 +302,7 @@ function AdicionarMateria({ onVoltar, onConfirmar }) {
               {infoCarregando && <div className="rec-add__info-sk"><div className="sk" style={{ height: 48 }} /><div className="sk" style={{ height: 14, width: '38%' }} /><div className="sk" style={{ height: 62 }} /><div className="sk" style={{ height: 62 }} /><div className="sk" style={{ height: 62 }} /></div>}
               {!infoCarregando && (
                 <div>
-                  <div className="rec-add__secao-wrap">
+                  <div className="rec-add__secao-wrap" ref={secaoRef}>
                     <button type="button" className={`rec-add__secao${secao ? ' rec-add__secao--cheia' : ''}`} aria-expanded={secaoAberta} onClick={() => setSecaoAberta(!secaoAberta)}>
                       <span className="rec-add__secao-txt">
                         {secao && secao.includes(' | ') && <span className="rec-add__secao-livro">{secao.split(' | ').slice(0, -1).join(' — ')}</span>}
@@ -308,7 +312,6 @@ function AdicionarMateria({ onVoltar, onConfirmar }) {
                     </button>
                     {secaoAberta && (
                       <>
-                        <div className="rec-fundo-clique" onClick={() => setSecaoAberta(false)} />
                         <div className="rec-add__secoes" role="listbox" aria-label="Seção">
                           <div className="rec-menu-filtro__busca"><div className="rec-campo-busca rec-campo-busca--estatico"><IcoRec nome="search-01" size={16} /><span>Pesquisar</span></div></div>
                           <div className="rec-add__secoes-lista">

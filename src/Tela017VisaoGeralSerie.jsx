@@ -5,6 +5,7 @@ import capa from './assets/caderno-capa.png'
 import { hashSerie, hashTurma, hashCaderno } from './lib/rotas.js'
 import { cadernosDaSerie } from './lib/turmasCadernos.js'
 import data from './mock-data.json'
+import { useFecharFora } from './components/useFecharFora.js'
 
 // Rodada 2 (TELA-017): Visão geral da série, aberta pelo nome da série no Hub de Turmas. Layout e textos do artefato
 // (`turma-detalhe.dc.html?todas=1&serie=…`, perfil Professor): breadcrumb, cabeçalho "Série / {série} ⌄ / Todas as turmas",
@@ -62,6 +63,8 @@ function SeletorSerie({ serie, aberto, setAberto }) {
 export default function Tela017VisaoGeralSerie({ serie, onVoltarHub }) {
   const [seletorAberto, setSeletorAberto] = useState(false)
   const [maisAberto, setMaisAberto] = useState(false)
+  const maisRef = useRef(null)
+  useFecharFora(maisAberto, () => setMaisAberto(false), maisRef) // C-62: clicar fora fecha sem bloquear o clique
   const turmas = turmasDaSerie(serie)
   const cadernos = cadernosDaSerie(serie)
   const disciplinaDe = (id) => data.disciplinas.find((d) => d.id === id)?.nome ?? id
@@ -95,13 +98,12 @@ export default function Tela017VisaoGeralSerie({ serie, onVoltarHub }) {
             <span className="serie-cabecalho__sub">Todas as turmas</span>
           </div>
           <div className="serie-cabecalho__acoes">
-            <div className="chip-wrap">
+            <div className="chip-wrap" ref={maisRef}>
               <button type="button" className="hub-turmas__mais" aria-label="Mais opções" title="Mais opções" aria-expanded={maisAberto} onClick={() => setMaisAberto(!maisAberto)}>
                 <Dots />
               </button>
               {maisAberto && (
                 <>
-                  <div className="hub-turmas__fora" onClick={() => setMaisAberto(false)} />
                   <div className="hub-turmas__menu hub-turmas__menu--direita">
                     <div className="hub-turmas__estatico">Criar turma</div>
                     <div className="hub-turmas__estatico">Criar várias turmas</div>

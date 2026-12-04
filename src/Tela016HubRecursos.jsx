@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { MenuLateral, BarraSuperior } from './components/Shell.jsx'
 import { IcoRec, CardRecurso, CardFavorito, chaveDe } from './components/RecursosBase.jsx'
-import { ChipFiltro, ChipDisciplina } from './components/RecursosFiltros.jsx'
+import { ChipFiltro, ChipDisciplina, useFecharFora } from './components/RecursosFiltros.jsx'
 import { PreviaRecurso, PainelDetalhes } from './components/RecursosPrevia.jsx'
 import {
   FERRAMENTAS, OPCOES_ADICIONAR, OPCOES_FILTRO, ICONES_FORMATO, DISCIPLINAS, ACESSADOS, MEUS_CADERNOS, CADERNOS_POR_VEZ,
@@ -14,6 +14,10 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
   const set = (p) => setEstado((e) => ({ ...e, ...(typeof p === 'function' ? p(e) : p) }))
   const { filtroSel, discs, termo, buscas, favoritos, acessadosN, cadernosN, resultadosN } = estado
   useEffect(() => { if (estado.previaAberta) setEstado((e) => ({ ...e, previaAberta: null })) }, [])
+  const addRef = useRef(null)
+  const buscaRef = useRef(null)
+  const menuCardRef = useRef(null)
+  const menuFavRef = useRef(null)
   const [menuAdd, setMenuAdd] = useState(false)
   const [filtroAberto, setFiltroAberto] = useState(null)
   const [texto, setTexto] = useState(termo)
@@ -36,6 +40,13 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
   const barraRef = useRef(null)
   const timer = useRef(null)
   const campoRef = useRef(null)
+
+  // C-62: clicar fora fecha os menus sem bloquear o clique (o botão ou link clicado responde de primeira). O gatilho do menu
+  // do card conta como "dentro", para clicar nele de novo continuar fechando o menu
+  useFecharFora(menuAdd, () => setMenuAdd(false), addRef)
+  useFecharFora(buscaAberta, () => setBuscaAberta(false), buscaRef)
+  useFecharFora(!!menu, () => setMenu(null), menuCardRef, menu?.el)
+  useFecharFora(!!menuFav, () => setMenuFav(null), menuFavRef, menuFav?.el)
 
   const ativos = filtrosAtivos(filtroSel, discs)
   const modoResultado = !!termo || ativos.length > 0
@@ -98,7 +109,7 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
     alternarFavorito: (item, chave, el) => {
       if (!ehFavorito(item)) { setFavorito(item, true); return }
       setMenu(null)
-      setMenuFav((m) => (m?.chave === chave ? null : { chave, item, ...posicao(el), y: posicao(el).y + 6 }))
+      setMenuFav((m) => (m?.chave === chave ? null : { chave, item, el, ...posicao(el), y: posicao(el).y + 6 }))
     },
     abrirMenu: (item, chave, el) => { setMenuFav(null); setMenu((m) => (m?.chave === chave ? null : { chave, item, el, ...posicao(el) })) },
   }
@@ -146,13 +157,12 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
             <h1 className="rec-titulo">Recursos</h1>
             <p className="rec-subtitulo">Ferramentas e materiais complementares para a sua rotina</p>
           </div>
-          <div className="rec-add-raiz">
+          <div className="rec-add-raiz" ref={addRef}>
             <button type="button" className="rec-btn-adicionar" aria-expanded={menuAdd} onClick={() => setMenuAdd(!menuAdd)}>
               <IcoRec nome="add-01" size={18} />Adicionar<IcoRec nome="arrow-down-01" size={18} />
             </button>
             {menuAdd && (
               <>
-                <div className="rec-fundo-clique" onClick={() => setMenuAdd(false)} />
                 <div className="rec-menu-add">
                   {OPCOES_ADICIONAR.map((o, i) => {
                     if (o.titulo) return <span key={i} className="rec-menu-add__cab">{o.titulo}</span>
@@ -194,7 +204,7 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
         </div>
 
         <div ref={barraRef} className={`rec-barra${modoResultado || carregando ? ' rec-barra--fixa' : ''}${grudado && (modoResultado || carregando) ? ' rec-barra--sombra' : ''}`}>
-          <div className="rec-busca-wrap">
+          <div className="rec-busca-wrap" ref={buscaRef}>
             <div className={`rec-busca${buscaAberta ? ' rec-busca--aberta' : ''}`} onClick={() => { setBuscaAberta(true); campoRef.current?.focus() }}>
               <IcoRec nome="search-01" size={18} className="rec-busca__lupa" />
               <input
@@ -212,7 +222,6 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
             </div>
             {buscaAberta && (
               <>
-                <div className="rec-fundo-clique rec-fundo-clique--busca" onClick={() => setBuscaAberta(false)} />
                 <div className="rec-sugestoes">
                   {q.length >= MIN_BUSCA ? (
                     <div className="rec-sugestoes__grade">
@@ -360,8 +369,7 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
 
       {menu && (
         <>
-          <div className="rec-fundo-clique rec-fundo-clique--menu" onClick={() => setMenu(null)} />
-          <div className="rec-menu-card" role="menu" style={{ left: menu.x, top: menu.y }}>
+          <div className="rec-menu-card" ref={menuCardRef} role="menu" style={{ left: menu.x, top: menu.y }}>
             <button type="button" role="menuitem" className="rec-menu-card__item" onClick={() => { const it = menu.item; guardarOrigem(menu.el); setMenu(null); setDicaVista(true); setPrevia(null); setPainel({ item: it, soPainel: true }) }}>
               <IcoRec nome="arrow-right-01" size={18} /><span>Ver detalhes</span>
             </button>
@@ -373,8 +381,7 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
       )}
       {menuFav && (
         <>
-          <div className="rec-fundo-clique rec-fundo-clique--menu" onClick={() => setMenuFav(null)} />
-          <div className="rec-menu-card rec-menu-card--fav" role="menu" style={{ left: menuFav.x, top: menuFav.y }}>
+          <div className="rec-menu-card rec-menu-card--fav" ref={menuFavRef} role="menu" style={{ left: menuFav.x, top: menuFav.y }}>
             <button type="button" role="menuitem" className="rec-menu-card__item rec-menu-card__item--fav" onClick={() => setFavorito(menuFav.item, false)}>
               <IcoRec nome="star-off" size={16} />Remover favorito
             </button>

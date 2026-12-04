@@ -1078,7 +1078,6 @@ button.faixa-atalho--funcional { font: inherit; font-size: 14px; font-weight: 50
 .hub-turmas__fechar:hover { background: #EBEFF7; }
 .hub-turmas__exibicao, .hub-turmas__ordem { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 8px; border: 0; border-radius: 8px; background: none; font-size: 14px; font-weight: 500; color: #4D5666; white-space: nowrap; }
 .hub-turmas__exibicao:hover, .hub-turmas__ordem:hover { background: #F5F7FA; }
-.hub-turmas__fora { position: fixed; inset: 0; z-index: 35; }
 .hub-turmas__menu { position: absolute; top: calc(100% + 8px); z-index: 40; min-width: 220px; padding: 8px; background: #fff; border: 1px solid #EBEFF7; border-radius: 14px; box-shadow: 0 16px 40px rgba(20,30,50,.16); }
 .hub-turmas__menu--direita { right: 0; }
 .hub-turmas__menu-titulo { padding: 8px 12px 6px; font-size: 12.5px; font-weight: 600; color: #626C80; }
@@ -1343,9 +1342,6 @@ button.exclusivos2__card, .exclusivos2__card--estatico { cursor: pointer; }
 }
 .sk { background: linear-gradient(90deg, #eef1f6 25%, #f5f7fa 50%, #eef1f6 75%); background-size: 200% 100%; animation: rec-sk 1.2s linear infinite; border-radius: 6px; }
 @keyframes rec-sk { from { background-position: 200% 0; } to { background-position: -200% 0; } }
-.rec-fundo-clique { position: fixed; inset: 0; z-index: 35; }
-.rec-fundo-clique--busca { z-index: 100; }
-.rec-fundo-clique--menu { z-index: 290; }
 
 .conteudo--recursos { color: #232831; overflow-x: clip; }
 .rec-topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
@@ -1803,4 +1799,6 @@ button.exclusivos2__card, .exclusivos2__card--estatico { cursor: pointer; }
 .em-construcao__icone svg { width: 28px; height: 28px; }
 .em-construcao__titulo { margin: 0; font-size: 20px; font-weight: 700; line-height: 1.3; color: var(--text-label); }
 .em-construcao__texto { margin: 0; font-size: 14px; line-height: 1.5; color: var(--text-caption); }
-
+/* C-63: itens sem destino (Orientações pedagógicas e Folha de Rascunho) não parecem clicáveis */
+.rec-previa__item--estatico { cursor: default; }
+.rec-previa__item--estatico:hover { background: none; }

@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import { Chevron, ChipIcone, Search } from './Icons.jsx'
 import MenuFiltro from './MenuFiltro.jsx'
+import { useFecharFora } from './useFecharFora.js'
 import { rotuloChip } from '../lib/hub.js'
 import { PERIODOS } from '../lib/disciplina.js'
 
@@ -22,11 +23,8 @@ export default function AtividadesFiltros({
   const [aberto, setAberto] = useState(null)
   const raiz = useRef(null)
 
-  useEffect(() => {
-    const fora = (e) => { if (raiz.current && !raiz.current.contains(e.target)) setAberto(null) }
-    document.addEventListener('mousedown', fora)
-    return () => document.removeEventListener('mousedown', fora)
-  }, [])
+  // C-62: só o chip com menu aberto conta como "dentro"; busca, outros chips e "Limpar filtros" respondem no primeiro clique e o menu fecha
+  useFecharFora(aberto !== null, () => setAberto(null), () => raiz.current?.querySelector(`[data-chip="${aberto}"]`)?.closest('.chip-wrap'))
 
   const onKeyDown = (e) => {
     if (e.key === 'Escape' && aberto) {

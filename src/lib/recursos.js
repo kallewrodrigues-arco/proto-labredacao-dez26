@@ -340,10 +340,13 @@ export function previaDoLab(item) {
       atividades: g.atividades.map((a) => ({ titulo: a.nome, sub: a.tipo, ...LIVRO, href: hashAtividadeDoCaderno(turmaRef.id, ID_CADERNO_LAB, c.nome, a.nome) })),
     })),
   }))
+  // C-63: os dois exclusivos do docente do Lab (Orientações pedagógicas e Folha de Rascunho) abrem a lista, antes dos capítulos
+  const subLivroLab = `${LAB} • ${turmaRef.serie.replace('Série', 'série')}`
+  const livroLab = ['Orientações pedagógicas', 'Folha de Rascunho'].map((titulo) => ({ titulo, sub: subLivroLab, estatico: true, ...LIVRO }))
   return {
     grupos,
     indice,
-    livro: [],
+    livro: livroLab,
     capituloTitulo: primeiro.nome,
     capitulo: [],
     moduloTitulo: eixo1.eixo,

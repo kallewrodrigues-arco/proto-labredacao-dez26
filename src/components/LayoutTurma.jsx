@@ -9,7 +9,8 @@ import data from '../mock-data.json'
 // seletor de turma, "Criar caderno" (estático) e a coluna esquerda com "Visão geral" e a lista de Cadernos
 const nomeSerie = (t) => t.nome.replace('Série', 'série')
 
-function SeletorTurma({ turma }) {
+// C-64: com um caderno aberto, trocar de turma abre o mesmo caderno na turma escolhida (os cadernos são os da série)
+function SeletorTurma({ turma, caderno }) {
   const [aberto, setAberto] = useState(false)
   const raiz = useRef(null)
   const turmas = data.turmas.filter((t) => t.serie === turma.serie).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'))
@@ -32,7 +33,7 @@ function SeletorTurma({ turma }) {
         <div className="turma-seletor__menu">
           <div className="turma-seletor__voltar"><Chevron size={16} dir="left" />Ver séries</div>
           {turmas.map((t) => (
-            <a key={t.id} className={`turma-seletor__item${t.id === turma.id ? ' turma-seletor__item--atual' : ''}`} href={hashTurma(t.id)} onClick={() => setAberto(false)}>
+            <a key={t.id} className={`turma-seletor__item${t.id === turma.id ? ' turma-seletor__item--atual' : ''}`} href={caderno ? hashCaderno(t.id, caderno.id) : hashTurma(t.id)} onClick={() => setAberto(false)}>
               {nomeSerie(t)}{t.id === turma.id && <span className="turma-seletor__atual">Atual</span>}
             </a>
           ))}
@@ -70,7 +71,7 @@ export default function LayoutTurma({ turma, caderno = null, onVoltarHub, childr
           <span className="turma-cabecalho__tile"><Group /></span>
           <div className="turma-cabecalho__titulo">
             <span className="turma-cabecalho__etiqueta">Turma</span>
-            <SeletorTurma turma={turma} />
+            <SeletorTurma turma={turma} caderno={caderno} />
           </div>
           <span className="btn btn--primario btn--estatico btn--44 turma-cabecalho__criar">+ Criar caderno</span>
         </header>

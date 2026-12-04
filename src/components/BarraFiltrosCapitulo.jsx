@@ -1,7 +1,8 @@
-import { useEffect, useRef } from 'react'
+import { useRef } from 'react'
 import { Chevron, MaisCirculo, CalendarioIcone } from './Icons.jsx'
 import { Cadeado } from './TileConteudo.jsx'
 import MenuFiltro from './MenuFiltro.jsx'
+import { useFecharFora } from './useFecharFora.js'
 import Toggle from './Toggle.jsx'
 import { rotuloChip } from '../lib/hub.js'
 import { temFiltro } from '../lib/capitulo.js'
@@ -23,12 +24,8 @@ export default function BarraFiltrosCapitulo({ filtros, onFiltros, onLimpar, for
   const chip = useRef(null)
   const CHIP_FORMATO = { key: 'formato', base: 'Formato', opcoes: formatos, multi: true }
 
-  useEffect(() => {
-    if (!menuAberto) return undefined
-    const fora = (e) => { if (!raiz.current?.contains(e.target)) onMenu(false) }
-    document.addEventListener('mousedown', fora)
-    return () => document.removeEventListener('mousedown', fora)
-  }, [menuAberto]) // eslint-disable-line react-hooks/exhaustive-deps
+  // C-62: só o chip Formato (com o menu) conta como "dentro"; "Agendados", "Limpar filtros" e os demais respondem no primeiro clique
+  useFecharFora(menuAberto, () => onMenu(false), () => chip.current?.closest('.chip-wrap'))
 
   const aoTeclar = (e) => {
     if (e.key === 'Escape' && menuAberto) { onMenu(false); chip.current?.focus() }

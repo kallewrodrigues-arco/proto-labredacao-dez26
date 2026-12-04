@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { MenuLateral, BarraSuperior } from './components/Shell.jsx'
 import MenuFiltro from './components/MenuFiltro.jsx'
+import { useFecharFora } from './components/useFecharFora.js'
 import CardCaderno from './components/CardCaderno.jsx'
 import CardTurma from './components/CardTurma.jsx'
 import { hashSerie } from './lib/rotas.js'
@@ -54,6 +55,8 @@ export default function Tela001HubTurmas({ estado, setEstado }) {
   const fecharBusca = () => set({ busca: '', buscaAplicada: '', buscaAberta: false })
   const emCadernos = estado.visao === 'cadernos'
   const alternar = (nome) => setMenu(menu === nome ? null : nome)
+  // C-62: Exibição e o "…" da série fecham ao clicar fora sem bloquear o clique (o chip com menu aberto conta como "dentro")
+  useFecharFora(menu === 'exibicao' || String(menu).startsWith('serie:'), () => setMenu(null), () => document.querySelector('.chip-wrap:has([aria-expanded="true"])'))
 
   return (
     <div className="tela" data-tela="TELA-001">
@@ -118,7 +121,6 @@ export default function Tela001HubTurmas({ estado, setEstado }) {
             </button>
             {menu === 'exibicao' && (
               <>
-                <div className="hub-turmas__fora" onClick={() => setMenu(null)} />
                 <div className="hub-turmas__menu hub-turmas__menu--direita" role="group" aria-label="Exibição">
                   <div className="hub-turmas__menu-titulo">Visualizar por</div>
                   {[['cadernos', 'Cadernos'], ['turmas', 'Turmas']].map(([v, rotulo]) => (
@@ -167,7 +169,6 @@ export default function Tela001HubTurmas({ estado, setEstado }) {
                     </button>
                     {menu === `serie:${g.serie}` && (
                       <>
-                        <div className="hub-turmas__fora" onClick={() => setMenu(null)} />
                         <div className="hub-turmas__menu" style={{ left: 0 }}>
                           <div className="hub-turmas__estatico">Criar caderno</div>
                         </div>
