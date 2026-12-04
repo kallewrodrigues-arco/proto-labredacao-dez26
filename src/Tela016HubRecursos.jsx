@@ -13,6 +13,7 @@ import {
 export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
   const set = (p) => setEstado((e) => ({ ...e, ...(typeof p === 'function' ? p(e) : p) }))
   const { filtroSel, discs, termo, buscas, favoritos, acessadosN, cadernosN, resultadosN } = estado
+  useEffect(() => { if (estado.previaAberta) setEstado((e) => ({ ...e, previaAberta: null })) }, [])
   const [menuAdd, setMenuAdd] = useState(false)
   const [filtroAberto, setFiltroAberto] = useState(null)
   const [texto, setTexto] = useState(termo)
@@ -20,7 +21,7 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
   const [carregando, setCarregando] = useState(false)
   const [menu, setMenu] = useState(null) // { chave, item, x, y }
   const [menuFav, setMenuFav] = useState(null)
-  const [previa, setPrevia] = useState(null)
+  const [previa, setPrevia] = useState(estado.previaAberta ?? null) // C-60: ao voltar da proposta, a prévia reabre
   const [painel, setPainel] = useState(null) // { item, soPainel }
   const [fechando, setFechando] = useState(false)
   const [dicaVista, setDicaVista] = useState(false)
@@ -389,6 +390,7 @@ export default function Tela016HubRecursos({ estado, setEstado, onAbrirHash }) {
           dicaVista={dicaVista}
           onFechar={() => { setPrevia(null); setPainel(null) }}
           onAlternarDetalhes={alternarPainel}
+          onAbrirAtividade={(href) => { setEstado((e) => ({ ...e, previaAberta: previa })); onAbrirHash(href, { daPrevia: true }) }}
         />
       )}
       {painel && (

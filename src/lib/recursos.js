@@ -6,7 +6,7 @@ import marca from '../marca.js'
 import { gerarAtividades } from './disciplina.js'
 import { capitulosDaCaderno } from './caderno.js'
 import { eixosDaCapitulo } from './capitulo.js'
-import { hashCaderno } from './rotas.js'
+import { hashCaderno, hashAtividadeDoCaderno } from './rotas.js'
 import capaCoc from '../assets/recursos/capa-cadernos-coc.svg'
 import capaBiologia from '../assets/recursos/capa-biologia-2.png'
 import capaPrototipo from '../assets/caderno-capa.png'
@@ -332,7 +332,16 @@ export function previaDoLab(item) {
   const indice = capitulos.map((c) => ({ rotulo: c.nome, modulos: eixosDaCapitulo(c.atividades).map((g) => g.eixo) }))
   const primeiro = capitulos[0]
   const [eixo1] = eixosDaCapitulo(primeiro.atividades)
+  // C-60: todas as propostas do Lab da série (as do Hub de Turmas), por capítulo e eixo; cada uma abre a TELA-005
+  const grupos = capitulos.map((c) => ({
+    capitulo: c.nome,
+    eixos: eixosDaCapitulo(c.atividades).map((g) => ({
+      eixo: g.eixo,
+      atividades: g.atividades.map((a) => ({ titulo: a.nome, sub: a.tipo, ...LIVRO, href: hashAtividadeDoCaderno(turmaRef.id, ID_CADERNO_LAB, c.nome, a.nome) })),
+    })),
+  }))
   return {
+    grupos,
     indice,
     livro: [],
     capituloTitulo: primeiro.nome,

@@ -12,9 +12,8 @@ const ITENS = [
   ['Relatórios', Chart], ['Recursos', Clip],
 ]
 
-// Rodada 2 RI-2601: Início, Turmas, Atividades e Recursos navegam; Relatórios é estático (mãozinha e hover, fora do Tab,
-// sem destino)
-const DESTINOS = { Início: '#/', Turmas: '#/turmas', Atividades: '#/atividades', Recursos: '#/recursos' }
+// Rodada 2 RI-2601 (revisto no C-61): Início, Turmas, Atividades, Relatórios e Recursos navegam; Relatórios abre o aviso "em construção"
+const DESTINOS = { Início: '#/', Turmas: '#/turmas', Atividades: '#/atividades', Relatórios: '#/relatorios', Recursos: '#/recursos' }
 
 // Gestão RI-503/PAD-514: `ativo` é o item destacado ("Turmas" nas TELAs 001 a 003; "Atividades" nas TELAs 006 e 009)
 // RI-804/RI-1803: `hub` é o item da própria tela ("Turmas" na TELA-001, "Atividades" na TELA-009, "Início" na TELA-013);

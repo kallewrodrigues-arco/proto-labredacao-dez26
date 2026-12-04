@@ -12,7 +12,15 @@ import capaPrototipo from '../assets/caderno-capa.png'
 import marca from '../marca.js'
 
 // Itens da lista de conteúdo (só hover; o artefato não liga a nada)
-function ItemPrevia({ it }) {
+function ItemPrevia({ it, onAbrir }) {
+  if (it.href) {
+    return (
+      <button type="button" className="rec-previa__item rec-previa__item--link" onClick={() => onAbrir(it.href)}>
+        <span className="rec-previa__item-ico" style={{ background: it.bg, color: it.fg }}><IcoRec nome={it.icone} size={20} /></span>
+        <span className="rec-previa__item-txt"><strong>{it.titulo}</strong><span>{it.sub}</span></span>
+      </button>
+    )
+  }
   return (
     <div className="rec-previa__item">
       <span className="rec-previa__item-ico" style={{ background: it.bg, color: it.fg }}><IcoRec nome={it.icone} size={20} /></span>
@@ -22,12 +30,14 @@ function ItemPrevia({ it }) {
 }
 
 // Pré-visualização (tela cheia, sem rota própria, como no artefato). `item` = caderno ou conteúdo
-export function PreviaRecurso({ item, detalhesAbertos, onFechar, onAlternarDetalhes, dicaVista }) {
+export function PreviaRecurso({ item, detalhesAbertos, onFechar, onAlternarDetalhes, dicaVista, onAbrirAtividade }) {
   const [dicaHover, setDicaHover] = useState(false)
   const [preDica, setPreDica] = useState(false)
   const conteudo = !!item.tipo
   const link = conteudo && ['Objeto digital', 'Link'].includes(item.tipo)
   const previa = useMemo(() => (item.lab ? previaDoLab(item) : { indice: INDICE_EXEMPLO, ...PREVIA_EXEMPLO }), [item])
+  const irPara = (id) => document.getElementById(id)?.scrollIntoView({ block: 'start', behavior: 'smooth' })
+  const aoTeclar = (id) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); irPara(id) } }
   const voltarRef = useRef(null)
   const detalhesRef = useRef(null)
   const detalhesAntes = useRef(detalhesAbertos)
@@ -86,14 +96,19 @@ export function PreviaRecurso({ item, detalhesAbertos, onFechar, onAlternarDetal
               <div className="rec-previa__indice-titulo">Índice</div>
               <div className="rec-previa__livro1"><span className="rec-previa__ponto" /><span>Livro 1</span><IcoRec nome="arrow-down-01" size={17} /></div>
               <div className="rec-previa__arvore">
-                {previa.indice.map((c) => (
-                  <div key={c.rotulo}>
-                    <div className="rec-previa__cap"><span className="rec-previa__anel" /><span>{c.rotulo}</span><IcoRec nome="arrow-down-01" size={15} /></div>
-                    <div className="rec-previa__mods">
-                      {c.modulos.map((m) => <div key={m} className="rec-previa__mod"><span className="rec-previa__pontinho" /><span>{m}</span></div>)}
+                {previa.indice.map((c, i) => {
+                  const lab = !!previa.grupos
+                  const idCap = `prev-c${i}`
+                  const ligacao = (id) => (lab ? { role: 'button', tabIndex: 0, onClick: () => irPara(id), onKeyDown: aoTeclar(id) } : {})
+                  return (
+                    <div key={c.rotulo}>
+                      <div className="rec-previa__cap" {...ligacao(idCap)}><span className="rec-previa__anel" /><span>{c.rotulo}</span><IcoRec nome="arrow-down-01" size={15} /></div>
+                      <div className="rec-previa__mods">
+                        {c.modulos.map((m, j) => <div key={m} className="rec-previa__mod" {...ligacao(`${idCap}-e${j}`)}><span className="rec-previa__pontinho" /><span>{m}</span></div>)}
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  )
+                })}
               </div>
               <div className="rec-previa__livro2"><span className="rec-previa__ponto rec-previa__ponto--escuro" /><span>Livro 2</span><IcoRec nome="arrow-down-01" size={17} /></div>
             </div>
@@ -103,13 +118,27 @@ export function PreviaRecurso({ item, detalhesAbertos, onFechar, onAlternarDetal
               {FORMATOS_PREVIA.map(([r, ic]) => <span key={r} className="rec-previa__formato"><IcoRec nome={ic} size={16} />{r}</span>)}
             </div>
             <div className="rec-previa__h-livro">Livro 1</div>
-            <div className="rec-previa__lista">{previa.livro.map((it, i) => <ItemPrevia key={i} it={it} />)}</div>
-            <div className="rec-previa__recuo">
-              <div className="rec-previa__h-cap">{previa.capituloTitulo}</div>
-              <div className="rec-previa__lista">{previa.capitulo.map((it, i) => <ItemPrevia key={i} it={it} />)}</div>
-              <div className="rec-previa__h-mod"><span className="rec-previa__canto" />{previa.moduloTitulo}</div>
-              <div className="rec-previa__lista rec-previa__lista--mod">{previa.modulo.map((it, i) => <ItemPrevia key={i} it={it} />)}</div>
-            </div>
+            {previa.grupos ? previa.grupos.map((g, i) => (
+              <div key={g.capitulo} className="rec-previa__recuo">
+                <div id={`prev-c${i}`} className="rec-previa__h-cap">{g.capitulo}</div>
+                {g.eixos.map((e, j) => (
+                  <div key={e.eixo}>
+                    <div id={`prev-c${i}-e${j}`} className="rec-previa__h-mod"><span className="rec-previa__canto" />{e.eixo}</div>
+                    <div className="rec-previa__lista rec-previa__lista--mod">{e.atividades.map((it) => <ItemPrevia key={it.href} it={it} onAbrir={onAbrirAtividade} />)}</div>
+                  </div>
+                ))}
+              </div>
+            )) : (
+              <>
+                <div className="rec-previa__lista">{previa.livro.map((it, i) => <ItemPrevia key={i} it={it} />)}</div>
+                <div className="rec-previa__recuo">
+                  <div className="rec-previa__h-cap">{previa.capituloTitulo}</div>
+                  <div className="rec-previa__lista">{previa.capitulo.map((it, i) => <ItemPrevia key={i} it={it} />)}</div>
+                  <div className="rec-previa__h-mod"><span className="rec-previa__canto" />{previa.moduloTitulo}</div>
+                  <div className="rec-previa__lista rec-previa__lista--mod">{previa.modulo.map((it, i) => <ItemPrevia key={i} it={it} />)}</div>
+                </div>
+              </>
+            )}
           </div>
         </div>
       )}

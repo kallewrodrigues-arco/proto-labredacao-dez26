@@ -9,7 +9,7 @@ import { cadernoDaTurma, slug } from './turmasCadernos.js'
 //   #/turmas/{t}/cadernos/{c}[?aba=relatorio|professores]         Caderno
 //   #/turmas/{t}/cadernos/{c}/capitulos/{cap}                     Capítulo
 //   …/capitulos/{cap}/atividades/{a}[/gestao|/agendar|/corrigir|/proposta]
-//   #/atividades · #/atividades/laboratorio-de-redacao · #/recursos · #/reset
+//   #/atividades · #/atividades/laboratorio-de-redacao · #/recursos · #/relatorios · #/reset
 // `{c}` é o id do caderno dentro da turma (`slug` do nome); `{cap}` e `{a}` são os nomes codificados.
 // Endereço não reconhecido, incluindo `#/turmas/{t}/disciplinas/…`, abre a Home.
 export const HASH_LAB = '#/atividades/laboratorio-de-redacao'
@@ -35,6 +35,7 @@ export function parseHash(hash) {
   if (caminho === '#/atividades') return { tela: 'atividades' }
   if (caminho === HASH_LAB) return { tela: 'listaLabAntiga' } // C-42: a Lista do Laboratório saiu; o App leva a Recursos filtrado
   if (caminho === '#/recursos') return { tela: 'recursos' }
+  if (caminho === '#/relatorios') return { tela: 'relatorios' }
   if (caminho === '#/turmas') return { tela: 'hub' }
   const serie = caminho.match(/^#\/turmas\/serie\/([^/]+)$/)
   if (serie) return data.series.includes(decodeURIComponent(serie[1])) ? { tela: 'serie', serie: decodeURIComponent(serie[1]) } : home

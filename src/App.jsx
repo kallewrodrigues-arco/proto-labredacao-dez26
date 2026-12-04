@@ -13,6 +13,7 @@ import { BotaoRecomecar } from './components/Shell.jsx'
 import { hashAtividade } from './lib/atividade.js'
 import { parseHash, hashTurma, hashCaderno, hashCapitulo, cadernoIdDe, HASH_RESET, EVENTO_LIMPAR_FILTROS } from './lib/rotas.js'
 import Tela016HubRecursos from './Tela016HubRecursos.jsx'
+import Tela018Relatorios from './Tela018Relatorios.jsx'
 import { ESTADO_PADRAO_RECURSOS } from './lib/recursosEstado.js'
 import { LAB } from './lib/recursos.js'
 import Tela015VisaoGeralTurma from './Tela015VisaoGeralTurma.jsx'
@@ -183,7 +184,7 @@ function AppTelas({ setToastApp }) {
   // Rodada 2 RI-2602: a origem "hub de atividades" só vale enquanto se está na cadeia da Gestão; fora dela
   // (Hubs, Home, Visão geral, Caderno, Capítulo) é esquecida, e a Gestão aberta por endereço volta a ser "Turmas"
   useEffect(() => {
-    if (['hub', 'turma', 'serie', 'home', 'recursos', 'atividades', 'caderno', 'capitulo'].includes(rota.tela)) {
+    if (['hub', 'turma', 'serie', 'home', 'recursos', 'relatorios', 'atividades', 'caderno', 'capitulo'].includes(rota.tela)) {
       veioDoHubAtividades.current = false
       veioDaVisaoGeral.current = false
     }
@@ -319,6 +320,7 @@ function AppTelas({ setToastApp }) {
 
   // Home RI-1801: página inicial; o estado dos hubs continua guardado aqui no App (RI-1805)
   if (rota.tela === 'home') return <Tela013Home />
+  if (rota.tela === 'relatorios') return <Tela018Relatorios />
 
   // C-42: o endereço antigo da Lista do Lab abre Recursos filtrado (troca a entrada no histórico; ver efeito acima)
   if (rota.tela === 'listaLabAntiga') return null
@@ -488,7 +490,7 @@ function AppTelas({ setToastApp }) {
   }
   // Rodada 2 RI-2401 (TELA-016): Hub de Recursos; no painel Detalhes do Lab, cada turma abre o caderno do Lab dela
   if (rota.tela === 'recursos') {
-    return <Tela016HubRecursos estado={recursos} setEstado={setRecursos} onAbrirHash={(h) => { window.location.hash = h }} />
+    return <Tela016HubRecursos estado={recursos} setEstado={setRecursos} onAbrirHash={(h, op) => { if (op?.daPrevia) { veioDaCapitulo.current = true; veioDaGestao.current = false }; window.location.hash = h }} />
   }
 
   return (
